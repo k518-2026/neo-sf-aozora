@@ -1415,5 +1415,19 @@
       "Kadowaki, T., Nishimori, H. (1998). Quantum annealing in the transverse Ising model. *Physical Review E*, 58(5), 5355-5363.",
       "Goldwasser, S., Micali, S., Rackoff, C. (1989). The Knowledge Complexity of Interactive Proof Systems. *SIAM Journal on Computing*, 18(1), 186-208."
     ]
+  },
+  {
+    "work_id": "dazai-goodbye",
+    "original_title": "グッド・バイ",
+    "original_author": "太宰治",
+    "reboot_title": "グッド・バイ――関係性の解体と匿名証明の諧曲",
+    "posted_at": "2026-11-29T09:49:47.422804+09:00",
+    "file_path": "content/2026-10-29_dazai_goodbye.md",
+    "status": "publish",
+    "references": [
+      "Lenaerts, J., Ginis, V. (2022). A beta-variational autoencoder (beta-VAE) to retrieve relevant degrees of freedom in a physical system. *Applications of Machine Learning 2022*, 10.",
+      "Camenisch, J., Lysyanskaya, A. (2004). Signature Schemes and Anonymous Credentials from Bilinear Maps. *Lecture Notes in Computer Science*, 56-72.",
+      "D. Gale, L. S. Shapley (2013). College Admissions and the Stability of Marriage. *The American Mathematical Monthly*, 120(5), 386."
+    ]
   }
 ]
