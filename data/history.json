@@ -1429,5 +1429,19 @@
       "Camenisch, J., Lysyanskaya, A. (2004). Signature Schemes and Anonymous Credentials from Bilinear Maps. *Lecture Notes in Computer Science*, 56-72.",
       "D. Gale, L. S. Shapley (2013). College Admissions and the Stability of Marriage. *The American Mathematical Monthly*, 120(5), 386."
     ]
+  },
+  {
+    "work_id": "miyazawa-donguri-to-yamaneko",
+    "original_title": "どんぐりと山猫",
+    "original_author": "宮沢賢治",
+    "reboot_title": "どんぐりと山猫――最適解の果てに揺らぐ魂の共鳴",
+    "posted_at": "2026-11-30T10:38:23.702471+09:00",
+    "file_path": "content/2026-10-29_miyazawa_donguri_to_yamaneko.md",
+    "status": "publish",
+    "references": [
+      "Arrow, K. J. (1950). A Difficulty in the Concept of Social Welfare. *Journal of Political Economy*, 58(4), 328-346.",
+      "Deb, K., Pratap, A., Agarwal, S., Meyarivan, T. (2002). A fast and elitist multiobjective genetic algorithm: NSGA-II. *IEEE Transactions on Evolutionary Computation*, 6(2), 182-197.",
+      "Dwork, C., Kumar, R., Naor, M., Sivakumar, D. (2001). Rank aggregation methods for the Web. *Proceedings of the 10th international conference on World Wide Web*, 613-622."
+    ]
   }
 ]
