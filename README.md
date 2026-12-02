@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成**: Mac mini M4 ローカルAI（Ollama `qwen2.5:14b` / `gemma4:12b` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の商用生成AI APIは一切使用せず、すべてローカル環境で執筆・画像生成を行っています。
-- **収録作品数**: 全 **150** 作品（うち挿絵付き **150** 作品 / 原典文豪 **32** 名 / 最終更新: 2026-12-02 10:56 JST）
+- **収録作品数**: 全 **151** 作品（うち挿絵付き **151** 作品 / 原典文豪 **32** 名 / 最終更新: 2026-12-02 11:04 JST）
 
 ---
 
@@ -14,6 +14,7 @@
 
 | No. | リブート小説タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | 原典作品（青空文庫） | 導入した現代先端科学技術 | 文字数 |
 |:---:|:---|:---:|:---:|:---:|:---|:---|---:|
+| 151 | **[無職の人』（再定義：トポロジカル・ノードと真空の揺らぎによる「存在」のパラドックス） - ムショク ノ サイ――孤立した魂を繋ぐ、非局所的な共鳴](content/2026-12-02_akutagawa_mushoku_no_sai.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/akutagawa-mushoku-no-sai.html) | [📄原稿](content/2026-12-02_akutagawa_mushoku_no_sai.md) | [🎨挿絵](content/2026-12-02_akutagawa_mushoku_no_sai.png) | 芥川龍之介[『無職の人』（再定義：トポロジカル・ノードと真空の揺らぎによる「存在」のパラドックス） - ムショク ノ サイ』](https://www.aozora.gr.jp/) | {古典数学}: トポロジー群を用いた『怪物（無職という社会的ステータス）』のパラメータ空間における位相変換制御、および非ユークリッド幾何学に基づく社会構造との境界定義問題。/[最先端科学]: AIST・超伝導量子回路によるマヨランナフェイrmionicモード実装と、理化学研究所（RIKEN）共同開発のトポロジカルメモリを用いた『人間としてのアイデンティティ』という状態ベクトルの維持制御。 | 6,084字 |
 | 150 | **[源氏物語（再定義：量子もつれによる『恋』の伝播とトポロジカル保護） - ゲンショ――非局所的愛執の幾何学的特異点](content/2026-12-02_osano_gensho.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/osano-gensho.html) | [📄原稿](content/2026-12-02_osano_gensho.md) | [🎨挿絵](content/2026-12-02_osano_gensho.png) | 紫式部[『源氏物語（再定義：量子もつれによる『恋』の伝播とトポロジカル保護） - ゲンショ』](https://www.aozora.gr.jp/) | 量子もつれ（Entanglement）、光トポロジカル絶縁体、エバネッセント波制御、非ユークリッド幾何学、カントール集合論 | 5,159字 |
 | 149 | **[「羅生門」(再定義：トポロジカル・ループと量子もつれの崩壊確率)――倫理の特異点、あるいは崩壊する自己の座標](content/2026-11-28_akutagawa_ronkaku.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/akutagawa-ronkaku.html) | [📄原稿](content/2026-11-28_akutagawa_ronkaku.md) | [🎨挿絵](content/2026-11-28_akutagawa_ronkaku.png) | 芥川龍之介[『「羅生門」(再定義：トポロジカル・ループと量子もつれの崩壊確率)』](https://www.aozora.gr.jp/) | **JAXA/RIKEN共同開発・超伝導単一電子箱（クーパー対）と量子誤り訂正符号を用いた確率論的パズル**：『倫理』という古典的なパラメータ空間内で、外部干渉（雨や悪魔の囁き）によるデコヒーレンスを補償し続ける計算アルゴリズムの実装。 | 5,698字 |
 | 148 | **[化け猫（再定義：量子もつれによる「非人」の存在確認とトポロジカル変相解析） - カブキモノ――位相差に溶ける境界線](content/2026-11-28_kunikida_kabukimono.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kunikida-kabukimono.html) | [📄原稿](content/2026-11-28_kunikida_kabukimono.md) | [🎨挿絵](content/2026-11-28_kunikida_kabukimono.png) | 国木田独歩[『化け猫（再定義：量子もつれによる「非人」の存在確認とトポロジカル変相解析） - カブキモノ』](https://www.aozora.gr.jp/) | AIST・超伝導量子回路型計算機におけるマヨランナフェイrmionicモードの実験検証とトポロジカル保護メモリ技術 / NIMS・理化学研究所（RIKEN）共同プロジェクトの生物蛍光タンパク質（BiFC）による非人間因子イメージング | 5,625字 |
