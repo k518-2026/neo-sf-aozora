@@ -1,5 +1,17 @@
 [
   {
+    "no": 154,
+    "work_id": "hideo-mizuki-no-ai",
+    "title": "迷宮（再定義：トポロジカル迷路と量子フォノンの最適化）』 - ミヅキ・ノウ・アイ――幾何学の深淵に溶ける意識の残響",
+    "original_title": "迷宮（再定義：トポロジカル迷路と量子フォノンの最適化）』 - ミヅキ・ノウ・アイ",
+    "original_author": "夢野久作",
+    "modern_tech": "{古典数学}: アーチェミディスの「牛と馬」問題に着想を得た、非ユークリッド幾何学を用いた集団的自律性パズル（群論による最適クラスタリング）。/[最先端科学]: AIST・量子情報科学研究センターにおけるマヨランナフェイrmionic モードの実験検証と、理化学研究所（RIKEN）・高エネルギー加速器研究機構（KEK）共同開発のトポロジカル量子メモリを用いた「清澄な意識」の状態維持制御。",
+    "has_image": true,
+    "url": "stories/hideo-mizuki-no-ai.html",
+    "image": "assets/images/hideo-mizuki-no-ai.png",
+    "char_count": 6058
+  },
+  {
     "no": 153,
     "work_id": "miyazawa-samigahashi",
     "title": "山椒大夫』(再定義：トポロジカル・カオス制御と量子もつれによる「悪」の収束) - サミガハシ――（慈悲という名の最適化アルゴリズム）",
