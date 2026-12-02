@@ -15,14 +15,10 @@
       Mac mini M4 ローカルAI（Ollama &amp; Draw Things FLUX.2）により執筆・挿絵生成し、GitHub Pages上で公開しています。
     </p>
     <div class="stats-bar">
-      <div class="stat-pill"><strong>149</strong> 収録作品</div>
-      <div class="stat-pill"><strong>149</strong> 挿絵付き作品</div>
-      <div class="stat-pill"><strong>31</strong> 原典文豪</div>
-<<<<<<< Updated upstream
-      <div class="stat-pill">最終更新: 2026-11-29 09:49 JST</div>
-=======
-      <div class="stat-pill">最終更新: 2026-11-28 21:00 JST</div>
->>>>>>> Stashed changes
+      <div class="stat-pill"><strong>150</strong> 収録作品</div>
+      <div class="stat-pill"><strong>150</strong> 挿絵付き作品</div>
+      <div class="stat-pill"><strong>32</strong> 原典文豪</div>
+      <div class="stat-pill">最終更新: 2026-12-02 10:56 JST</div>
     </div>
   </header>
 
@@ -31,7 +27,7 @@
       <div class="filter-group">
         <input type="search" id="searchInput" class="search-input" placeholder="作品名・原典・科学技術キーワードで検索..." oninput="filterCards()" />
         <select id="authorFilter" class="select-filter" onchange="filterCards()">
-          <option value="">すべての原典作家（31名）</option>
+          <option value="">すべての原典作家（32名）</option>
           <option value="中島敦">中島敦</option>
           <option value="久生十蘭">久生十蘭</option>
           <option value="伊藤左千夫">伊藤左千夫</option>
@@ -57,6 +53,7 @@
           <option value="泉鏡花">泉鏡花</option>
           <option value="海野十三">海野十三</option>
           <option value="田山花袋">田山花袋</option>
+          <option value="紫式部">紫式部</option>
           <option value="織田作之助">織田作之助</option>
           <option value="芥川龍之介">芥川龍之介</option>
           <option value="菊池寛">菊池寛</option>
@@ -66,7 +63,7 @@
         </select>
         <select id="imageFilter" class="select-filter" onchange="filterCards()">
           <option value="">すべて表示</option>
-          <option value="yes">🎨 挿絵ありのみ (149)</option>
+          <option value="yes">🎨 挿絵ありのみ (150)</option>
         </select>
         <select id="sortOrder" class="select-filter" onchange="sortCards()">
           <option value="desc">新しい順（#大 → #01）</option>
@@ -77,6 +74,22 @@
     </div>
 
     <div class="story-grid" id="storyGrid">
+      <article class="story-card" data-no="150" data-author="紫式部" data-illustrated="yes" data-search="源氏物語（再定義：量子もつれによる『恋』の伝播とトポロジカル保護） - ゲンショ――非局所的愛執の幾何学的特異点 源氏物語（再定義：量子もつれによる『恋』の伝播とトポロジカル保護） - ゲンショ 紫式部 量子もつれ（entanglement）、光トポロジカル絶縁体、エバネッセント波制御、非ユークリッド幾何学、カントール集合論 平安京を舞台に紫式部が描く「恋」とは何か。古典的物語構造を量子もつれ状態ベクトルとして再定義し、『光源氏』の愛と美意識が非局所的なトポロジカル保護により、時間結晶（time crystal）のように安定して伝播する過程を描写するハードsf短編。jaxa/nict開発のエバネッセント波制御装置で可視化される「恋」の波形を解析し、京大ciraの実験室オルガノイド技術を用いて登場人物たちを生体コンピューターとして再起動させる実験記録である。">
+        <a href="stories/osano-gensho.html" class="card-thumb-wrap">
+          <img class="card-thumb" src="assets/images/osano-gensho.png" alt="源氏物語（再定義：量子もつれによる『恋』の伝播とトポロジカル保護） - ゲンショ――非局所的愛執の幾何学的特異点" loading="lazy" />
+          <span class="card-no-badge">#150</span>
+        </a>
+        <div class="card-body">
+          <div class="card-origin">原典：紫式部『源氏物語（再定義：量子もつれによる『恋』の伝播とトポロジカル保護） - ゲンショ』</div>
+          <h2 class="card-title"><a href="stories/osano-gensho.html">源氏物語（再定義：量子もつれによる『恋』の伝播とトポロジカル保護） - ゲンショ――非局所的愛執の幾何学的特異点</a></h2>
+          <div class="card-tech">🔬 量子もつれ（Entanglement）、光トポロジカル絶縁体、エバネッセント波制御、非ユークリッド幾何学、カントール集合論</div>
+          <p class="card-summary">平安京を舞台に紫式部が描く「恋」とは何か。古典的物語構造を量子もつれ状態ベクトルとして再定義し、『光源氏』の愛と美意識が非局所的なトポロジカル保護により、時間結晶（Time Crystal）のように安定して伝播する過程を描写するハードSF短編。JAXA/NICT開発のエバネッセント波制御装置で可視化される「恋」の波形を解析し、京大CiRAの実験室オルガノイド技術を用いて登場人物たちを生体コンピューターとして再起動させる実験記録である。</p>
+          <div class="card-footer">
+            <span>約 5,159 文字 🎨 挿絵付</span>
+            <a class="read-link" href="stories/osano-gensho.html">作品を読む →</a>
+          </div>
+        </div>
+      </article>
       <article class="story-card" data-no="149" data-author="芥川龍之介" data-illustrated="yes" data-search="「羅生門」(再定義：トポロジカル・ループと量子もつれの崩壊確率)――倫理の特異点、あるいは崩壊する自己の座標 「羅生門」(再定義：トポロジカル・ループと量子もつれの崩壊確率) 芥川龍之介 **jaxa/riken共同開発・超伝導単一電子箱（クーパー対）と量子誤り訂正符号を用いた確率論的パズル**：『倫理』という古典的なパラメータ空間内で、外部干渉（雨や悪魔の囁き）によるデコヒーレンスを補償し続ける計算アルゴリズムの実装。 暴雨滲む城下町の屋敷で、退屈した侍が羅生門へ赴く道中を記述するハードsf版では、彼の『善悪の倫理観』はトポロジカルなループ構造としてモデル化された量子ビットである。悪魔（ai エージェント）との対話は、この閉じた論理的圏内におけるデコヒーレンスを誘発させるノイズ源として定義される。侍が自らの「人間性」という情報を破棄し、新たな計算空間へ移行する瞬間は、トポロジカル量子メモリからの情報の消失と、光学的エタニティ・トラップに閉じ込められた『悪』の確率分布変化によって可視化され、非ユークリッド的な視点から再構築される。">
         <a href="stories/akutagawa-ronkaku.html" class="card-thumb-wrap">
           <img class="card-thumb" src="assets/images/akutagawa-ronkaku.png" alt="「羅生門」(再定義：トポロジカル・ループと量子もつれの崩壊確率)――倫理の特異点、あるいは崩壊する自己の座標" loading="lazy" />

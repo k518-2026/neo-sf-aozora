@@ -1,5 +1,17 @@
 [
   {
+    "no": 150,
+    "work_id": "osano-gensho",
+    "title": "源氏物語（再定義：量子もつれによる『恋』の伝播とトポロジカル保護） - ゲンショ――非局所的愛執の幾何学的特異点",
+    "original_title": "源氏物語（再定義：量子もつれによる『恋』の伝播とトポロジカル保護） - ゲンショ",
+    "original_author": "紫式部",
+    "modern_tech": "量子もつれ（Entanglement）、光トポロジカル絶縁体、エバネッセント波制御、非ユークリッド幾何学、カントール集合論",
+    "has_image": true,
+    "url": "stories/osano-gensho.html",
+    "image": "assets/images/osano-gensho.png",
+    "char_count": 5159
+  },
+  {
     "no": 149,
     "work_id": "akutagawa-ronkaku",
     "title": "「羅生門」(再定義：トポロジカル・ループと量子もつれの崩壊確率)――倫理の特異点、あるいは崩壊する自己の座標",
