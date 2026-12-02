@@ -1,5 +1,17 @@
 [
   {
+    "no": 153,
+    "work_id": "miyazawa-samigahashi",
+    "title": "山椒大夫』(再定義：トポロジカル・カオス制御と量子もつれによる「悪」の収束) - サミガハシ――（慈悲という名の最適化アルゴリズム）",
+    "original_title": "山椒大夫』(再定義：トポロジカル・カオス制御と量子もつれによる「悪」の収束) - サミガハシ",
+    "original_author": "宮沢賢治",
+    "modern_tech": "{古典数学}: カントール集合論を用いたトポロジカル・パラドックス問題、および非ユークリッド幾何学における自己言及的ループ構造 (Self-referential Loop)。/[最先端科学]: RIKEN（理化学研究所）量子情報計算研究センターの超伝導回路型量子コンピュータによる『救済』という状態ベクトルの最適化制御、および東大・京大理工連携での脳機インターフェースを用いた主観的体験の客観化。",
+    "has_image": true,
+    "url": "stories/miyazawa-samigahashi.html",
+    "image": "assets/images/miyazawa-samigahashi.png",
+    "char_count": 5690
+  },
+  {
     "no": 152,
     "work_id": "yoshino-kuroi-otome",
     "title": "黒い乙女（再定義：非可逆情報のトポロジカル保存と量子もつれの崩壊確率） - クローイオトンメ――記憶の幽霊を繋ぎ止める「織り糸」の幾何学",
