@@ -1472,5 +1472,19 @@
       "Betti, R., Hurricane, O. A. (2016). Inertial-confinement fusion with lasers. *Nature Physics*, 12(5), 435-448.",
       "Reynolds, S. P. (2008). Supernova Remnants at High Energy. *Annual Review of Astronomy and Astrophysics*, 46(1), 89-126."
     ]
+  },
+  {
+    "work_id": "dazai-chikukendan",
+    "original_title": "畜犬談",
+    "original_author": "太宰治",
+    "reboot_title": "畜犬談――報酬ハッキングする聖犬の機略",
+    "posted_at": "2026-12-04T05:18:47.627698+09:00",
+    "file_path": "content/2026-10-29_dazai_chikukendan.md",
+    "status": "publish",
+    "references": [
+      "Park, P. S., Goldstein, S., O’Gara, A., Chen, M., Hendrycks, D. (2024). AI deception: A survey of examples, risks, and potential solutions. *Patterns*, 5(5), 100988.",
+      "Hwangbo, J., Lee, J., Dosovitskiy, A., Bellicoso, D., Tsounis, V., Koltun, V., et al. (2019). Learning agile and dynamic motor skills for legged robots. *Science Robotics*, 4(26).",
+      "Quirk, G. J., Mueller, D. (2008). Neural Mechanisms of Extinction Learning and Retrieval. *Neuropsychopharmacology*, 33(1), 56-72."
+    ]
   }
 ]
