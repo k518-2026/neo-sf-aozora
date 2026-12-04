@@ -1844,8 +1844,8 @@ Based on the following Japanese sci-fi reboot novel (inspired by Aozora Bunko li
         progress_callback: Optional[Callable[[str], None]] = None,
     ) -> Tuple[Optional[Path], str]:
         """
-        Generates a 512x512 sci-fi illustration using Draw Things HTTP API
-        (`http://kenomac-mini:7860/sdapi/v1/txt2img`, model `flux_2_klein_base_4b_i8x.ckpt`)
+        Generates a 1024x1024 sci-fi illustration using Draw Things HTTP API
+        (`http://kenomac-mini:7860/sdapi/v1/txt2img`, model `flux_2_klein_4b_i8x.ckpt` distilled)
         with an English prompt created by `gemma4:12b`.
         Returns (saved_image_path_or_None, english_prompt_used).
         """
@@ -1870,8 +1870,8 @@ Based on the following Japanese sci-fi reboot novel (inspired by Aozora Bunko li
         if progress_callback:
             progress_callback(f"Draw Things ({self.draw_things_host}) で挿絵画像を生成中 (FLUX.2 [klein] 4B)...")
         logger.info(
-            f"[Draw Things: {self.draw_things_host}] Generating 512x512 illustration "
-            f"(steps=12, guidance=4.0, sampler='Euler A Trailing')..."
+            f"[Draw Things: {self.draw_things_host}] Generating 1024x1024 illustration "
+            f"(distilled klein 4B: steps=4, guidance=1.0, sampler='DDIM Trailing')..."
         )
 
         style_suffix = (
@@ -1892,11 +1892,13 @@ Based on the following Japanese sci-fi reboot novel (inspired by Aozora Bunko li
                 "text, letters, words, kanji, chinese characters, japanese text, english text, typography, title, "
                 "watermark, signature, logo, caption, book cover"
             ),
-            "width": 512,
-            "height": 512,
-            "steps": 16,
-            "guidance_scale": 4.0,
-            "sampler": "Euler A Trailing",
+            "model": os.getenv("DRAW_THINGS_MODEL", "flux_2_klein_4b_i8x.ckpt"),
+            "width": 1024,
+            "height": 1024,
+            "steps": 4,
+            "guidance_scale": 1.0,
+            "sampler": "DDIM Trailing",
+            "shift": 3,
         }
         try:
             data = json.dumps(payload).encode("utf-8")
