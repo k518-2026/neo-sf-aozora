@@ -567,6 +567,11 @@ def run_writer_role(
         try:
             content, reboot_title, _ = local_gen.generate_story(work=work, ending_theme="random")
             safe_id = work["id"].replace("-", "_")
+            from src.claude_reviewer import review_or_hold
+            reviewed = review_or_hold(content, f"{today_str}_{safe_id}", "neo-sf", work=work, work_id=work["id"])
+            if reviewed is None:
+                continue
+            content = reviewed
             out_path = Path(f"content/{today_str}_{safe_id}.md")
             out_path.parent.mkdir(parents=True, exist_ok=True)
             out_path.write_text(content, encoding="utf-8")

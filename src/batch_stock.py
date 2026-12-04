@@ -1,5 +1,4 @@
 import argparse
-import json
 import logging
 import os
 import subprocess
@@ -164,9 +163,9 @@ def main():
         help="Overwrite even if a stock file or illustration already exists"
     )
     parser.add_argument(
-        "--no-review",
+        "--review",
         action="store_true",
-        help="Skip Claude review. Drafts go to pending_review/ and are NOT published"
+        help="Review each draft with Claude before stocking (costs API fees; same as CLAUDE_REVIEW=1)"
     )
     parser.add_argument(
         "--verbose", "-v",
@@ -294,11 +293,10 @@ def main():
         logger.error("未生成の題材が0件。data/aozora_catalog.json に実在する作品を足してから実行する。")
         sys.exit(1)
 
-    if not args.no_review:
-        from src.claude_reviewer import review_story, ReviewFailed  # noqa: F401
-        if not (os.getenv("ANTHROPIC_API_KEY") or os.getenv("ANTHROPIC_AUTH_TOKEN")):
-            logger.error("ANTHROPIC_API_KEY が無いので Claude 校閲ができない。.env に書いてから実行する。")
-            sys.exit(1)
+    from src.claude_reviewer import review_or_hold, require_api_key
+    if args.review:
+        os.environ["CLAUDE_REVIEW"] = "1"
+    require_api_key()
 
     logger.info(f"Selected {len(targets)} work(s) for local batch generation: {[w['title'] for w in targets]}")
     generated_files: List[Path] = []
@@ -315,36 +313,10 @@ def main():
             safe_id = work["id"].replace("-", "_")
             stem = f"{today_str}_{safe_id}"
 
-            if args.no_review:
-                # 校閲しない原稿は公開の流れ（content/）に入れない
-                pending = Path("pending_review") / f"{stem}.md"
-                pending.parent.mkdir(parents=True, exist_ok=True)
-                pending.write_text(content, encoding="utf-8")
-                logger.warning(f"--no-review: 未校閲の原稿を {pending} に置いた（公開されない）")
+            reviewed = review_or_hold(content, stem, "neo-sf", work=work, work_id=work["id"])
+            if reviewed is None:
                 continue
-
-            logger.info(f"Claude で校閲中: '{reboot_title}'")
-            try:
-                review = review_story(content, work)
-            except ReviewFailed as rf:
-                pending = Path("pending_review") / f"{stem}.md"
-                pending.parent.mkdir(parents=True, exist_ok=True)
-                pending.write_text(content, encoding="utf-8")
-                (pending.with_suffix(".review.json")).write_text(
-                    json.dumps({"error": str(rf), **rf.report}, ensure_ascii=False, indent=2),
-                    encoding="utf-8",
-                )
-                logger.error(f"校閲できなかったので公開に回さない: {rf} -> {pending}")
-                continue
-
-            content = review.markdown
-            report_path = Path("data/reviews") / f"{stem}.json"
-            report_path.parent.mkdir(parents=True, exist_ok=True)
-            report_path.write_text(
-                json.dumps({"work_id": work["id"], **review.to_report()}, ensure_ascii=False, indent=2),
-                encoding="utf-8",
-            )
-            logger.info(f"校閲済み: {review.verdict}・修正 {len(review.issues)} 件 -> {report_path}")
+            content = reviewed
 
             out_path = Path(f"content/{stem}.md")
             out_path.parent.mkdir(parents=True, exist_ok=True)
