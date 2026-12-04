@@ -1,5 +1,17 @@
 [
   {
+    "no": 139,
+    "work_id": "kyusei-kinro",
+    "title": "金狼――超高次元ラティスへの溶融",
+    "original_title": "金狼",
+    "original_author": "久生十蘭",
+    "modern_tech": "理研・東大 局所トポロジカル秩序に基づく超伝導スピントロニクス・強相関電子系における動的非平衡状態のスピン波制御・フェルミ面近傍のボース・アインシュタイン凝縮現象",
+    "has_image": true,
+    "url": "stories/kyusei-kinro.html",
+    "image": "assets/images/kyusei-kinro.png",
+    "char_count": 6333
+  },
+  {
     "no": 138,
     "work_id": "dazai-hazakura-to-mateki",
     "title": "葉桜と魔笛――数理の調べに託した最期の独白",
