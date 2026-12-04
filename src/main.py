@@ -336,6 +336,13 @@ def main():
             # Save to content directory
             today_str = datetime.now(JST).strftime("%Y-%m-%d")
             safe_id = target_work['id'].replace("-", "_")
+            from src.claude_reviewer import review_or_hold
+            reviewed = review_or_hold(content, f"{today_str}_{safe_id}", "neo-sf",
+                                      work=target_work, work_id=target_work["id"])
+            if reviewed is None:
+                logger.error("Claude 校閲に通らなかったので投稿しない。")
+                sys.exit(1)
+            content = reviewed
             target_file = Path(f"content/{today_str}_{safe_id}.md")
             target_file.parent.mkdir(parents=True, exist_ok=True)
             target_file.write_text(content, encoding="utf-8")
