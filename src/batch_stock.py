@@ -1,4 +1,5 @@
 import argparse
+import json
 import logging
 import os
 import subprocess
@@ -163,6 +164,11 @@ def main():
         help="Overwrite even if a stock file or illustration already exists"
     )
     parser.add_argument(
+        "--no-review",
+        action="store_true",
+        help="Skip Claude review. Drafts go to pending_review/ and are NOT published"
+    )
+    parser.add_argument(
         "--verbose", "-v",
         action="store_true",
         help="Enable debug logging"
@@ -277,18 +283,22 @@ def main():
     else:
         targets = history_mgr.select_unstocked_works(count=args.count)
         if len(targets) < args.count:
-            shortage = args.count - len(targets)
-            new_works = local_gen.generate_new_catalog_works(
-                existing_catalog=history_mgr.catalog,
-                count=max(shortage, 3),
+            # 2026-12-04: ローカル LLM による題材の自動生成は止めた。存在しない青空文庫作品を
+            # でっち上げたため。題材は実在を確かめてから data/aozora_catalog.json に人が足す。
+            logger.warning(
+                f"未生成の題材が {len(targets)} 件しかない（{args.count} 件を指定）。"
+                "題材の自動生成は無効。実在を確かめた作品を data/aozora_catalog.json に足すこと。"
             )
-            if new_works:
-                history_mgr.append_catalog_works(new_works)
-                targets = history_mgr.select_unstocked_works(count=args.count)
 
     if not targets:
-        logger.error("Failed to select or generate any new catalog works for batch stock!")
+        logger.error("未生成の題材が0件。data/aozora_catalog.json に実在する作品を足してから実行する。")
         sys.exit(1)
+
+    if not args.no_review:
+        from src.claude_reviewer import review_story, ReviewFailed  # noqa: F401
+        if not (os.getenv("ANTHROPIC_API_KEY") or os.getenv("ANTHROPIC_AUTH_TOKEN")):
+            logger.error("ANTHROPIC_API_KEY が無いので Claude 校閲ができない。.env に書いてから実行する。")
+            sys.exit(1)
 
     logger.info(f"Selected {len(targets)} work(s) for local batch generation: {[w['title'] for w in targets]}")
     generated_files: List[Path] = []
@@ -303,7 +313,40 @@ def main():
             )
             today_str = datetime.now(JST).strftime("%Y-%m-%d")
             safe_id = work["id"].replace("-", "_")
-            out_path = Path(f"content/{today_str}_{safe_id}.md")
+            stem = f"{today_str}_{safe_id}"
+
+            if args.no_review:
+                # 校閲しない原稿は公開の流れ（content/）に入れない
+                pending = Path("pending_review") / f"{stem}.md"
+                pending.parent.mkdir(parents=True, exist_ok=True)
+                pending.write_text(content, encoding="utf-8")
+                logger.warning(f"--no-review: 未校閲の原稿を {pending} に置いた（公開されない）")
+                continue
+
+            logger.info(f"Claude で校閲中: '{reboot_title}'")
+            try:
+                review = review_story(content, work)
+            except ReviewFailed as rf:
+                pending = Path("pending_review") / f"{stem}.md"
+                pending.parent.mkdir(parents=True, exist_ok=True)
+                pending.write_text(content, encoding="utf-8")
+                (pending.with_suffix(".review.json")).write_text(
+                    json.dumps({"error": str(rf), **rf.report}, ensure_ascii=False, indent=2),
+                    encoding="utf-8",
+                )
+                logger.error(f"校閲できなかったので公開に回さない: {rf} -> {pending}")
+                continue
+
+            content = review.markdown
+            report_path = Path("data/reviews") / f"{stem}.json"
+            report_path.parent.mkdir(parents=True, exist_ok=True)
+            report_path.write_text(
+                json.dumps({"work_id": work["id"], **review.to_report()}, ensure_ascii=False, indent=2),
+                encoding="utf-8",
+            )
+            logger.info(f"校閲済み: {review.verdict}・修正 {len(review.issues)} 件 -> {report_path}")
+
+            out_path = Path(f"content/{stem}.md")
             out_path.parent.mkdir(parents=True, exist_ok=True)
             out_path.write_text(content, encoding="utf-8")
             generated_files.append(out_path)

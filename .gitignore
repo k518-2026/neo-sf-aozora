@@ -37,3 +37,6 @@ ENV/
 
 # Preview files
 preview_output.html
+
+# Claude 校閲に通らなかった原稿（公開しない）
+pending_review/
