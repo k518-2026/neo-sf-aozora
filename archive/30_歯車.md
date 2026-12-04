@@ -3,7 +3,7 @@ title: "歯車――幻影の歯輪"
 tags: ["SF", "青空文庫", "芥川龍之介", "最先端科学", "ラブロマンス"]
 ---
 
-**原案：芥川龍之介[『歯車』](https://www.aozora.gr.jp/cards/000879/card42.html)（青空文庫）**
+**原案：芥川龍之介[『歯車』](https://www.aozora.gr.jp/cards/000879/card42377.html)（青空文庫）**
 
 * * *
 

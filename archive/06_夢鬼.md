@@ -2,7 +2,7 @@ yaml
 title: 夢鬼――深層ニューロデコーディングにおける共感性シナプス制御の未来
 ```
 
-**原案：蘭郁二郎[『夢鬼』](https://www.aozora.gr.jp/cards/000325/card2189.html)（青空文庫）**
+**原案：蘭郁二郎[『夢鬼』](https://www.aozora.gr.jp/cards/000325/card2187.html)（青空文庫）**
 
 * * *
 

@@ -2,7 +2,7 @@
 title: 『人間レコード――ゲノム・シンフォニーの目覚め』
 ---
 
-**原案：夢野久作[『人間レコード』](https://www.aozora.gr.jp/cards/000096/card1071.html)（青空文庫）**
+**原案：夢野久作[『人間レコード』](https://www.aozora.gr.jp/cards/000096/card2119.html)（青空文庫）**
 
 * * *
 
