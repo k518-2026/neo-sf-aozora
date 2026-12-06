@@ -1,5 +1,17 @@
 [
   {
+    "no": 140,
+    "work_id": "mori-gyogenki",
+    "title": "魚玄機――量子相転移による精神の幾何学的再構築",
+    "original_title": "魚玄機",
+    "original_author": "森鴎外",
+    "modern_tech": "理研・東大・JAXA 共同開発：高次元多様体上のトポロジカル欠陥を制御する「動的幾何学メタマテリアル」および超高速スパコンによる非線形力学解析",
+    "has_image": true,
+    "url": "stories/mori-gyogenki.html",
+    "image": "assets/images/mori-gyogenki.png",
+    "char_count": 6846
+  },
+  {
     "no": 139,
     "work_id": "kyusei-kinro",
     "title": "金狼――超高次元ラティスへの溶融",

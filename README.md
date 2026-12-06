@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成**: Mac mini M4 ローカルAI（Ollama `qwen2.5:14b` / `gemma4:12b` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の商用生成AI APIは一切使用せず、すべてローカル環境で執筆・画像生成を行っています。
-- **収録作品数**: 全 **139** 作品（うち挿絵付き **139** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-06 10:15 JST）
+- **収録作品数**: 全 **140** 作品（うち挿絵付き **140** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-06 20:19 JST）
 
 ---
 
@@ -14,6 +14,7 @@
 
 | No. | リブート小説タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | 原典作品（青空文庫） | 導入した現代先端科学技術 | 文字数 |
 |:---:|:---|:---:|:---:|:---:|:---|:---|---:|
+| 140 | **[魚玄機――量子相転移による精神の幾何学的再構築](content/2026-12-05_mori_gyogenki.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/mori-gyogenki.html) | [📄原稿](content/2026-12-05_mori_gyogenki.md) | [🎨挿絵](content/2026-12-05_mori_gyogenki.png) | 森鴎外[『魚玄機』](https://www.aozora.gr.jp/cards/000129/card2051.html) | 理研・東大・JAXA 共同開発：高次元多様体上のトポロジカル欠陥を制御する「動的幾何学メタマテリアル」および超高速スパコンによる非線形力学解析 | 6,846字 |
 | 139 | **[金狼――超高次元ラティスへの溶融](content/2026-12-04_kyusei_kinro.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyusei-kinro.html) | [📄原稿](content/2026-12-04_kyusei_kinro.md) | [🎨挿絵](content/2026-12-04_kyusei_kinro.png) | 久生十蘭[『金狼』](https://www.aozora.gr.jp/cards/001224/card46148.html) | 理研・東大 局所トポロジカル秩序に基づく超伝導スピントロニクス・強相関電子系における動的非平衡状態のスピン波制御・フェルミ面近傍のボース・アインシュタイン凝縮現象 | 6,333字 |
 | 138 | **[葉桜と魔笛――数理の調べに託した最期の独白](content/2026-11-26_dazai_hazakura_to_mateki.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/dazai-hazakura-to-mateki.html) | [📄原稿](content/2026-11-26_dazai_hazakura_to_mateki.md) | [🎨挿絵](content/2026-11-26_dazai_hazakura_to_mateki.png) | 太宰治[『葉桜と魔笛』](https://www.aozora.gr.jp/cards/000035/card42376.html) | 産業技術総合研究所（AIST）量子・AI融合技術ビジネス開発グローバル研究拠点（G-QuAT）による超伝導単一光子検出モジュールおよび量子鍵配送（QKD）、チェスの「ナイト・ツアー（Knight's Tour）」におけるハミルトン路パリティ変調、川渡りパズルの禁忌状態回避アルゴリズムを応用した高信頼フォノン（音響）パルス暗号伝送 | 5,964字 |
 | 137 | **[悟浄出世――量子迷宮の深淵に咲く一輪の愛](content/2026-11-26_nakajima_gojo_shusse.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/nakajima-gojo-shusse.html) | [📄原稿](content/2026-11-26_nakajima_gojo_shusse.md) | [🎨挿絵](content/2026-11-26_nakajima_gojo_shusse.png) | 中島敦[『悟浄出世』](https://www.aozora.gr.jp/cards/000119/card2521.html) | 理化学研究所（RIKEN）光量子コンピューティング研究センターおよび東京大学による大規模時間領域多重光量子コンピュータ（2次元クラスタ状態）、トレモーの迷路脱出アルゴリズム（Trémaux's maze algorithm）による合法状態空間深さ優先探索（DFS）、ディオファントス不定方程式の可解性判定と量子超越性アルゴリズム | 6,015字 |
