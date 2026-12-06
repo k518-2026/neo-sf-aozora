@@ -2190,5 +2190,21 @@
     "narration_file": "137_金狼_narration.txt",
     "full_file": "137_金狼_full.txt",
     "original_md_file": "137_金狼.md"
+  },
+  {
+    "work_no": 138,
+    "work_id": "mori-gyogenki",
+    "title": "魚玄機",
+    "subtitle": "量子相転移による精神の幾何学的再構築",
+    "attribution": "",
+    "original_author": "森鴎外",
+    "original_title": "魚玄機",
+    "aozora_url": "https://www.aozora.gr.jp/cards/000129/card2051.html",
+    "modern_tech": "理研・東大・JAXA 共同開発：高次元多様体上のトポロジカル欠陥を制御する「動的幾何学メタマテリアル」および超高速スパコンによる非線形力学解析",
+    "summary": "かつて『魚玄機』が描いた精神の深淵は、現代科学において多次元空間の位相幾何（トポロジー）的な特異点へと再定義される。主人公は、高次元多様体内に埋め込まれた「意識」という名の情報構造を解析する量子計算学者である。彼はJAXAと理研が開発した動的幾何学メタマテリアルを用い、微細な位相の揺らぎから個人の意志決定プロセスを抽出する。しかし、計算過程でカオス理論に基づく予測不能な「魚玄機」——すなわち自己参照的なフィードバック・ループが生じ、観測者の意識は多次元空間へと拡散し始める。古典的内省と最先端幾何学が衝突する極限の知覚体験を描くハードSFリブート。",
+    "char_count": 4725,
+    "narration_file": "138_魚玄機_narration.txt",
+    "full_file": "138_魚玄機_full.txt",
+    "original_md_file": "138_魚玄機.md"
   }
 ]
