@@ -282,12 +282,17 @@ def main():
     else:
         targets = history_mgr.select_unstocked_works(count=args.count)
         if len(targets) < args.count:
-            # 2026-12-04: ローカル LLM による題材の自動生成は止めた。存在しない青空文庫作品を
-            # でっち上げたため。題材は実在を確かめてから data/aozora_catalog.json に人が足す。
-            logger.warning(
-                f"未生成の題材が {len(targets)} 件しかない（{args.count} 件を指定）。"
-                "題材の自動生成は無効。実在を確かめた作品を data/aozora_catalog.json に足すこと。"
-            )
+            # 2026-12-04: ローカル LLM による題材の自動生成は、でっち上げ（存在しない作品）が出たため一度止めた。
+            # 同日、利用者が生成を許可。ただし青空文庫の公式一覧と照合し、実在・著作権切れだけを採用する
+            # （src/aozora_verify.py）。足りない件数に届かなければ、届いた分だけ書く。
+            need = args.count - len(targets)
+            logger.info(f"未生成の題材が {len(targets)} 件。不足 {need} 件を、公式一覧で実在を確かめながら自動生成する。")
+            new_works = local_gen.generate_new_catalog_works(history_mgr.catalog, count=need)
+            if new_works:
+                history_mgr.append_catalog_works(new_works)
+                targets = history_mgr.select_unstocked_works(count=args.count)
+            else:
+                logger.warning("実在を確かめられた新しい題材を作れなかった。")
 
     if not targets:
         logger.error("未生成の題材が0件。data/aozora_catalog.json に実在する作品を足してから実行する。")
