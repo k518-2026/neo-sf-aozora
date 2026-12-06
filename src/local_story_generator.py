@@ -20,6 +20,9 @@ from src.story_generator import (
 
 logger = logging.getLogger(__name__)
 
+# 2026-12-06 利用者指示: 挿絵・4コマに文字を入れない（src/wordless.py）
+from src.wordless import wordless_prompt
+
 DEFAULT_OLLAMA_HOST = "http://rtx5060lp:11434"
 SECONDARY_LLM_HOST = "http://rtx5060lp:11434"
 FALLBACK_OLLAMA_HOSTS = [
@@ -1884,7 +1887,7 @@ Based on the following Japanese sci-fi reboot novel (inspired by Aozora Bunko li
 
         url = f"{self.draw_things_host}/sdapi/v1/txt2img"
         payload = {
-            "prompt": en_prompt,
+            "prompt": wordless_prompt(en_prompt),
             "negative_prompt": (
                 "pitch black background, murky dark room, underexposed, muddy shadows, low contrast, washed out, "
                 "deformed eyes, asymmetrical eyes, weird eyes, crossed eyes, misaligned pupils, poorly drawn eyes, "
@@ -1940,7 +1943,8 @@ Based on the following Japanese sci-fi reboot novel (inspired by Aozora Bunko li
         to reliably design `count` new Neo-SF Aozora catalog entries.
         """
         installed = self.get_installed_models()
-        planner_model = "qwen3.5:9b" if "qwen3.5:9b" in installed else self.resolve_model_name()
+        _want = os.getenv("NOVEL_PLANNER_MODEL", "shosetsu:latest")  # 2026-12-04 ユーザー指示: あらすじも shosetsu
+        planner_model = _want if _want in installed else ("qwen3.5:9b" if "qwen3.5:9b" in installed else self.resolve_model_name())
         existing_ids = {w.get("id", "") for w in existing_catalog}
         existing_titles = {w.get("title", "") for w in existing_catalog}
 
@@ -1970,7 +1974,7 @@ Based on the following Japanese sci-fi reboot novel (inspired by Aozora Bunko li
 {recent_summary}
 
 【必須ルール】
-1. 原典には**実在する青空文庫収録の名作・短編**（夏目漱石、芥川龍之介、太宰治、宮沢賢治、中島敦、梶井基次郎、夢野久作、坂口安吾、江戸川乱歩、泉鏡花、森鴎外、国木田独歩、堀辰雄、新美南吉、小川未明、海野十三、蘭郁二郎、久生十蘭、織田作之助、横光利一などの**実在する作品名**）のうち、上記リストにまだ無いものを選ぶこと。架空の作品名や「（未収録短編設定）」などの注記は絶対に入れないこと。
+1. 原典は**次の作品に固定**する。題名・著者は変えず、そのまま `title` と `author` に入れること: 『{_pick_title}』（{_pick_author}）（青空文庫収録の実在作品）。
 2. `author` には純粋な著者名のみ（例: `夏目漱石`）を入れること。
 3. `id` は `author-work-romaji` 形式の英小文字とハイフンのみ（例: `soseki-yume-juya`）。
 4. `theme` と `modern_tech` には、【古典数学・計算科学パズルモチーフ】と【日本の国内最先端研究機関（RIKEN、AIST、JAXA、NICT、NIMS、東京大学、京都大学、東北大学など）の最先端科学技術】を融合させること。
@@ -1993,7 +1997,14 @@ Based on the following Japanese sci-fi reboot novel (inspired by Aozora Bunko li
                     )
                     it = json.loads(self._clean_llm_output(raw), strict=False)
                     if isinstance(it, dict) and it.get("title") and it.get("theme"):
-                        slug = re.sub(r"[^a-z0-9-]+", "-", str(it.get("id", "")).lower()).strip("-")
+                        # 2026-12-04: 実在しない作品のでっち上げを防ぐ。公式一覧に無い・著作権が残る作品は捨てる。
+                        from src.aozora_verify import find_work
+                        _row = find_work(str(it["title"]).strip(" 『』"), re.sub(r"\s*[\(（].*?[\)）]", "", str(it.get("author") or "")))
+                        if _row is None:
+                            logger.warning(f"  -> 青空文庫の一覧に無い／著作権が残る題材を却下: 『{it.get('title')}』({it.get('author')})")
+                            continue
+                        it["_card_url"] = _row.get("図書カードURL") or "https://www.aozora.gr.jp/"
+                        slug =re.sub(r"[^a-z0-9-]+", "-", str(it.get("id", "")).lower()).strip("-")
                         if not slug:
                             slug = f"neosf-work-{len(existing_catalog) + idx + 1}"
                         if slug in existing_ids or it["title"] in existing_titles:
@@ -2005,7 +2016,7 @@ Based on the following Japanese sci-fi reboot novel (inspired by Aozora Bunko li
                             "id": slug,
                             "title": str(it["title"]).strip(" 『』"),
                             "author": clean_author,
-                            "url": "https://www.aozora.gr.jp/",
+                            "url": it.get("_card_url") or "https://www.aozora.gr.jp/",
                             "theme": str(it["theme"]).strip(),
                             "modern_tech": str(it.get("modern_tech") or it["theme"]).strip(),
                             "summary": str(it.get("summary") or it["theme"]).strip(),
@@ -2019,3 +2030,13 @@ Based on the following Japanese sci-fi reboot novel (inspired by Aozora Bunko li
 
         return generated
 
+        # 2026-12-04: 題名は LLM に考えさせない。公式一覧から実在作品を先に選び、LLM には SF の構想だけを書かせる。
+        from src.aozora_verify import sample_candidates
+        _authors = sorted({w.get("author", "") for w in existing_catalog if w.get("author")})
+        _cands = sample_candidates(_authors, existing_titles, max(count * 4, 8))
+            if not _cands:
+                logger.warning("公式一覧に、使える実在の題材が残っていない。")
+                break
+            _pick = _cands.pop()
+            _pick_author = (_pick.get("姓", "") + _pick.get("名", "")).strip()
+            _pick_title = _pick.get("作品名", "").strip()
