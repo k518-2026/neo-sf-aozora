@@ -1,5 +1,41 @@
 [
   {
+    "no": 143,
+    "work_id": "dazai-juunigatsu-youka",
+    "title": "十二月八日――量子相転移による自我の再構成",
+    "original_title": "十二月八日",
+    "original_author": "太宰治",
+    "modern_tech": "RIKEN・東大・量子多体問題における強相関電子系ダイナミクス（Dynamical Mean-Field Theory）および、極低温下での非平衡統計力学に基づく時間発展シミュレーション技術",
+    "has_image": true,
+    "url": "stories/dazai-juunigatsu-youka.html",
+    "image": "assets/images/dazai-juunigatsu-youka.png",
+    "char_count": 6353
+  },
+  {
+    "no": 142,
+    "work_id": "kyusei-seirinzu",
+    "title": "西林図――量子多体問題における幾何学的迷宮",
+    "original_title": "西林図",
+    "original_author": "久生十蘭",
+    "modern_tech": "理研・東京大学：超伝導量子ビットを用いた多体相互作用シミュレーション・極低温下でのスピン軌道トルクによる格子構造の動的変容計測",
+    "has_image": true,
+    "url": "stories/kyusei-seirinzu.html",
+    "image": "assets/images/kyusei-seirinzu.png",
+    "char_count": 6898
+  },
+  {
+    "no": 141,
+    "work_id": "dazai-mizusen",
+    "title": "水仙――量子共鳴する魂の散逸",
+    "original_title": "水仙",
+    "original_author": "太宰治",
+    "modern_tech": "理研・東大超伝導量子ビットによる多体波動関数のコヒーレンス維持、およびディラック・フェルミオンの局在化制御を用いた「自己」の再定義",
+    "has_image": true,
+    "url": "stories/dazai-mizusen.html",
+    "image": "assets/images/dazai-mizusen.png",
+    "char_count": 6641
+  },
+  {
     "no": 140,
     "work_id": "mori-gyogenki",
     "title": "魚玄機――量子相転移による精神の幾何学的再構築",
