@@ -1545,38 +1545,64 @@ class LocalStoryGenerator:
             deduped_lines.append(line)
         return "\n".join(deduped_lines).strip()
 
-    def generate_story(
+    def _write_story_by_scenes(
         self,
         work: Dict[str, Any],
-        ending_theme: Optional[str] = None,
-    ) -> Tuple[str, str, List[str]]:
-        """
-        Generates a complete, publication-ready Aozora Bunko sci-fi reboot markdown document:
-        1) Pre-fetches 3 authentic, DOI-verified scientific papers via Crossref API.
-        2) Generates a 3,500-4,500 char story body via Local LLM (Ollama).
-        3) Runs a multi-stage verification & proofreading pass (`proofread_and_polish_story`)
-           to eliminate any sentence/paragraph repetitions, Chinese character leaks, or cutoffs.
-        4) Generates the accessible 3-point Technical Commentary via Local LLM grounded in the 3 verified papers.
-        5) Deterministically attaches the YAML frontmatter, original work header, and verified Scientific References.
-        Returns: (full_markdown, reboot_title, list_of_short_references)
-        """
-        model = self.resolve_model_name()
-        theme_info = select_ending_theme(ending_theme)
-        logger.info(
-            f"[Local LLM: {model}] Starting generation for '{work['title']}' ({work['author']}) "
-            f"| Ending Theme: ★{theme_info['name']}★"
+        model: str,
+        theme_info: Dict[str, Any],
+        tech_context_block: str,
+        verified_papers: List[Dict[str, str]],
+    ) -> Optional[Tuple[str, str]]:
+        """改良案3: 筋立て（JSON）→ 4場面を1つずつ書く。できなければ None。"""
+        from src.story_craft import write_story
+
+        if self._is_openai_compatible_host(self.ollama_host):
+            return None  # 場面ごとの執筆は Ollama 用
+        director = work.get("_director_plot_blueprint")
+        parody = theme_info.get("id") == "parody"
+        brief = f"""【原典】青空文庫『{work['title']}』（{work['author']}）
+- テーマ: {work['theme']}
+- あらすじ・リブートの視点: {work['summary']}
+【作品の形】原典を原案に、現代・近未来の科学で語り直す短編SF（本文 約4,000字）。
+【作中に自然に取り入れる3つの科学要素（専門用語の連発や数式は避け、人間ドラマに溶け込ませる）】
+{tech_context_block}
+【結末のテーマ: {theme_info['name']}】{theme_info['description']}
+{("【構成作家の事前プロット（参考）】" + chr(10) + director) if director else ""}
+{"【演出】古典の深刻な葛藤を最新技術で大真面目に解決しようとする滑稽なズレと、テンポのよい会話劇で笑わせる。" if parody else ""}"""
+        roles = [
+            "発端と違和感: 舞台の情景と主人公・相棒の名前と関係を示し、原典のモチーフと科学要素1が結びついた奇妙な謎を提示する",
+            "調査と深まる謎: 会話劇と心理の駆け引きの中で科学要素2を使って調べる。結末につながる伏線を張り、予想外の異常で終える",
+            "核心と転機: 科学要素3が決定的な役割を果たし、謎の核心に迫る。危機か大きな転換が起きる",
+            "どんでん返しと結末: 伏線を回収する意外な真相と、人間や世界の見方が変わる気づき。夢オチは禁止",
+        ]
+        result = write_story(
+            brief, roles, [1000, 1000, 1000, 1000],
+            title_rule=f"- title は「{work['title']}――（物語の核心を突く魅力的な副題）」の形にする。",
+            extra_rules="- 原典について確かでない事実（あらすじ・人物・刊行年）を書き足さない。",
+            style_rules="- 地の文は文学的に。科学の説明は会話と五感の描写で見せる。"
+            + ("\n- 星新一や筒井康隆のような切れ味のある風刺と知的な笑いを入れる。" if parody else ""),
+            final_marker="（了）", model=model, host=self.ollama_host,
         )
+        if result is None:
+            return None
+        title, body, _ = result
+        if not title.startswith(work['title']):
+            title = f"{work['title']}――{title}"
+        body = re.sub(r"https?://\S+", "", body)
+        body, _ = self._remove_fuzzy_repetitions(body)
+        if not body.rstrip().endswith("（了）"):
+            body = body.rstrip() + "\n\n（了）"
+        return title, body
 
-        # Step 1: Pre-fetch 100% real, DOI-verified scientific papers from Crossref
-        verified_papers = self.fetch_verified_references_for_work(work)
-        tech_summary_lines = []
-        for idx, p in enumerate(verified_papers, start=1):
-            tech_summary_lines.append(
-                f"{idx}. 【技術要素{idx}: {p['tech_label']}】\n"
-                f"   - 実在根拠論文: {p['authors']} ({p['year']}) \"{p['title']}\" ({p['journal']})"
-            )
-        tech_context_block = "\n".join(tech_summary_lines)
-
+    def _write_story_in_two_parts(
+        self,
+        work: Dict[str, Any],
+        model: str,
+        theme_info: Dict[str, Any],
+        tech_context_block: str,
+        verified_papers: List[Dict[str, str]],
+    ) -> Tuple[str, str]:
+        """従来の書き方: 前半（第1・第2シーン）と後半（第3・第4シーン）の2回で書く。"""
         # Step 2A: Generate Part 1 of the Story (Title + Scene 1 & Scene 2: Setup, Mystery & Investigation)
         part1_prompt = f"""以下の青空文庫の名作を原案とし、指定された3つの現代科学要素を取り入れた短編SF小説の**【前半パート（第1シーン・第2シーン：目標1,800〜2,200文字）】**を執筆してください。
 
@@ -1688,6 +1714,48 @@ class LocalStoryGenerator:
         story_body = re.sub(r"(\*\s*\*\s*\*\s*\n+){2,}", "* * *\n\n", story_body)
         # Remove any stray URLs inside the novel body
         story_body = re.sub(r"https?://\S+", "", story_body)
+        return reboot_title, story_body
+
+    def generate_story(
+        self,
+        work: Dict[str, Any],
+        ending_theme: Optional[str] = None,
+    ) -> Tuple[str, str, List[str]]:
+        """
+        Generates a complete, publication-ready Aozora Bunko sci-fi reboot markdown document:
+        1) Pre-fetches 3 authentic, DOI-verified scientific papers via Crossref API.
+        2) Generates a 3,500-4,500 char story body via Local LLM (Ollama).
+        3) Runs a multi-stage verification & proofreading pass (`proofread_and_polish_story`)
+           to eliminate any sentence/paragraph repetitions, Chinese character leaks, or cutoffs.
+        4) Generates the accessible 3-point Technical Commentary via Local LLM grounded in the 3 verified papers.
+        5) Deterministically attaches the YAML frontmatter, original work header, and verified Scientific References.
+        Returns: (full_markdown, reboot_title, list_of_short_references)
+        """
+        model = self.resolve_model_name()
+        theme_info = select_ending_theme(ending_theme)
+        logger.info(
+            f"[Local LLM: {model}] Starting generation for '{work['title']}' ({work['author']}) "
+            f"| Ending Theme: ★{theme_info['name']}★"
+        )
+
+        # Step 1: Pre-fetch 100% real, DOI-verified scientific papers from Crossref
+        verified_papers = self.fetch_verified_references_for_work(work)
+        tech_summary_lines = []
+        for idx, p in enumerate(verified_papers, start=1):
+            tech_summary_lines.append(
+                f"{idx}. 【技術要素{idx}: {p['tech_label']}】\n"
+                f"   - 実在根拠論文: {p['authors']} ({p['year']}) \"{p['title']}\" ({p['journal']})"
+            )
+        tech_context_block = "\n".join(tech_summary_lines)
+
+        # 改良案3: 筋立て → 場面ごとに書く（できなければ従来の前半・後半の2回書き）
+        scene_result = self._write_story_by_scenes(work, model, theme_info, tech_context_block, verified_papers)
+        if scene_result is not None:
+            reboot_title, story_body = scene_result
+        else:
+            reboot_title, story_body = self._write_story_in_two_parts(
+                work, model, theme_info, tech_context_block, verified_papers
+            )
 
         # Step 3: Dedicated Verification, Deduplication & Proofreading Pass
         logger.info(f"[Local LLM: {model}] Step 3/4: Verifying & proofreading story to eliminate repetitions...")
@@ -1961,8 +2029,18 @@ Based on the following Japanese sci-fi reboot novel (inspired by Aozora Bunko li
             "required": ["id", "title", "author", "theme", "modern_tech", "summary"],
         }
 
+        # 2026-12-04: 題名は LLM に考えさせない。公式一覧から実在作品を先に選び、LLM には SF の構想だけを書かせる。
+        from src.aozora_verify import sample_candidates
+        _authors = sorted({w.get("author", "") for w in existing_catalog if w.get("author")})
+        _cands = sample_candidates(_authors, existing_titles, max(count * 4, 8))
         generated: List[Dict[str, Any]] = []
         for idx in range(count):
+            if not _cands:
+                logger.warning("公式一覧に、使える実在の題材が残っていない。")
+                break
+            _pick = _cands.pop()
+            _pick_author = (_pick.get("姓", "") + _pick.get("名", "")).strip()
+            _pick_title = _pick.get("作品名", "").strip()
             recent_items = (existing_catalog + generated)[-25:]
             recent_summary = "\n".join(
                 [f"- {w.get('id')}: 『{w.get('title')}』({w.get('author')}) / {w.get('theme')}" for w in recent_items]
@@ -2030,13 +2108,3 @@ Based on the following Japanese sci-fi reboot novel (inspired by Aozora Bunko li
 
         return generated
 
-        # 2026-12-04: 題名は LLM に考えさせない。公式一覧から実在作品を先に選び、LLM には SF の構想だけを書かせる。
-        from src.aozora_verify import sample_candidates
-        _authors = sorted({w.get("author", "") for w in existing_catalog if w.get("author")})
-        _cands = sample_candidates(_authors, existing_titles, max(count * 4, 8))
-            if not _cands:
-                logger.warning("公式一覧に、使える実在の題材が残っていない。")
-                break
-            _pick = _cands.pop()
-            _pick_author = (_pick.get("姓", "") + _pick.get("名", "")).strip()
-            _pick_title = _pick.get("作品名", "").strip()

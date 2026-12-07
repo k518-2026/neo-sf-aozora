@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成**: Mac mini M4 ローカルAI（Ollama `qwen2.5:14b` / `gemma4:12b` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の商用生成AI APIは一切使用せず、すべてローカル環境で執筆・画像生成を行っています。
-- **収録作品数**: 全 **140** 作品（うち挿絵付き **140** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-07 10:29 JST）
+- **収録作品数**: 全 **143** 作品（うち挿絵付き **143** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-07 22:07 JST）
 
 ---
 
@@ -14,6 +14,9 @@
 
 | No. | リブート小説タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | 原典作品（青空文庫） | 導入した現代先端科学技術 | 文字数 |
 |:---:|:---|:---:|:---:|:---:|:---|:---|---:|
+| 143 | **[十二月八日――量子相転移による自我の再構成](content/2026-12-07_dazai_juunigatsu_youka.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/dazai-juunigatsu-youka.html) | [📄原稿](content/2026-12-07_dazai_juunigatsu_youka.md) | [🎨挿絵](content/2026-12-07_dazai_juunigatsu_youka.png) | 太宰治[『十二月八日』](https://www.aozora.gr.jp/cards/000035/card253.html) | RIKEN・東大・量子多体問題における強相関電子系ダイナミクス（Dynamical Mean-Field Theory）および、極低温下での非平衡統計力学に基づく時間発展シミュレーション技術 | 6,353字 |
+| 142 | **[西林図――量子多体問題における幾何学的迷宮](content/2026-12-07_kyusei_seirinzu.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyusei-seirinzu.html) | [📄原稿](content/2026-12-07_kyusei_seirinzu.md) | [🎨挿絵](content/2026-12-07_kyusei_seirinzu.png) | 久生十蘭[『西林図』](https://www.aozora.gr.jp/cards/001224/card46081.html) | 理研・東京大学：超伝導量子ビットを用いた多体相互作用シミュレーション・極低温下でのスピン軌道トルクによる格子構造の動的変容計測 | 6,898字 |
+| 141 | **[水仙――量子共鳴する魂の散逸](content/2026-12-07_dazai_mizusen.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/dazai-mizusen.html) | [📄原稿](content/2026-12-07_dazai_mizusen.md) | [🎨挿絵](content/2026-12-07_dazai_mizusen.png) | 太宰治[『水仙』](https://www.aozora.gr.jp/cards/000035/card2272.html) | 理研・東大超伝導量子ビットによる多体波動関数のコヒーレンス維持、およびディラック・フェルミオンの局在化制御を用いた「自己」の再定義 | 6,641字 |
 | 140 | **[魚玄機――量子相転移による精神の幾何学的再構築](content/2026-12-05_mori_gyogenki.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/mori-gyogenki.html) | [📄原稿](content/2026-12-05_mori_gyogenki.md) | [🎨挿絵](content/2026-12-05_mori_gyogenki.png) | 森鴎外[『魚玄機』](https://www.aozora.gr.jp/cards/000129/card2051.html) | 理研・東大・JAXA 共同開発：高次元多様体上のトポロジカル欠陥を制御する「動的幾何学メタマテリアル」および超高速スパコンによる非線形力学解析 | 6,846字 |
 | 139 | **[金狼――超高次元ラティスへの溶融](content/2026-12-04_kyusei_kinro.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyusei-kinro.html) | [📄原稿](content/2026-12-04_kyusei_kinro.md) | [🎨挿絵](content/2026-12-04_kyusei_kinro.png) | 久生十蘭[『金狼』](https://www.aozora.gr.jp/cards/001224/card46148.html) | 理研・東大 局所トポロジカル秩序に基づく超伝導スピントロニクス・強相関電子系における動的非平衡状態のスピン波制御・フェルミ面近傍のボース・アインシュタイン凝縮現象 | 6,333字 |
 | 138 | **[葉桜と魔笛――数理の調べに託した最期の独白](content/2026-11-26_dazai_hazakura_to_mateki.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/dazai-hazakura-to-mateki.html) | [📄原稿](content/2026-11-26_dazai_hazakura_to_mateki.md) | [🎨挿絵](content/2026-11-26_dazai_hazakura_to_mateki.png) | 太宰治[『葉桜と魔笛』](https://www.aozora.gr.jp/cards/000035/card42376.html) | 産業技術総合研究所（AIST）量子・AI融合技術ビジネス開発グローバル研究拠点（G-QuAT）による超伝導単一光子検出モジュールおよび量子鍵配送（QKD）、チェスの「ナイト・ツアー（Knight's Tour）」におけるハミルトン路パリティ変調、川渡りパズルの禁忌状態回避アルゴリズムを応用した高信頼フォノン（音響）パルス暗号伝送 | 5,964字 |

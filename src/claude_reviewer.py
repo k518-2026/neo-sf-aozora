@@ -458,6 +458,26 @@ def review_or_hold(markdown: str, stem: str, profile: str, work: Optional[dict] 
         qpath.parent.mkdir(parents=True, exist_ok=True)
         qpath.write_text(json.dumps({"work_id": work_id, **q.to_dict()}, ensure_ascii=False, indent=2), encoding="utf-8")
 
+    # 改良案4: ローカル LLM での校閲（費用なし。LOCAL_REVIEW=0 で止める）。
+    # 明らかな誤りだけを「元の文 → 直した文」で差し替える。うまくいかなくても原稿はそのまま進める。
+    from src.story_craft import local_review, local_review_enabled
+    from src.draft_quality import check
+    if local_review_enabled():
+        try:
+            reviewed, lr = local_review(markdown, profile)
+            fixable, fatal = check(reviewed, profile)
+            if fatal or fixable:
+                logger.warning(f"ローカル校閲の結果に崩れが出たので使わない: {fatal + fixable}")
+            else:
+                markdown = reviewed
+                logger.info(f"ローカル校閲: 直した {len(lr['applied'])} 件 / 採らなかった {len(lr['rejected'])} 件（{lr['seconds']}秒）")
+                if lr["applied"]:
+                    lpath = REPO_ROOT / "data" / "reviews" / f"{stem}.local.json"
+                    lpath.parent.mkdir(parents=True, exist_ok=True)
+                    lpath.write_text(json.dumps({"work_id": work_id, **lr}, ensure_ascii=False, indent=2), encoding="utf-8")
+        except Exception as e:
+            logger.warning(f"ローカル校閲を飛ばした（原稿はそのまま進める）: {e}")
+
     if not review_enabled():
         return markdown
     logger.info(f"Claude で校閲中: {stem}")
