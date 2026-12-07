@@ -2206,5 +2206,53 @@
     "narration_file": "138_魚玄機_narration.txt",
     "full_file": "138_魚玄機_full.txt",
     "original_md_file": "138_魚玄機.md"
+  },
+  {
+    "work_no": 139,
+    "work_id": "dazai-mizusen",
+    "title": "水仙",
+    "subtitle": "量子共鳴する魂の散逸",
+    "attribution": "",
+    "original_author": "太宰治",
+    "original_title": "水仙",
+    "aozora_url": "https://www.aozora.gr.jp/cards/000035/card2272.html",
+    "modern_tech": "理研・東大超伝導量子ビットによる多体波動関数のコヒーレンス維持、およびディラック・フェルミオンの局在化制御を用いた「自己」の再定義",
+    "summary": "水仙の花が咲く湿地帯は、高次元リー群における非可換な代数構造を持つ「自我」の特異点として再構築される。主人公は、他者との境界を曖昧にする量子的な共鳴現象を引き起こす。理研と東大の最先端技術を用いた超伝導量子ビットによる多体波動関数のコヒーレンス維持装置により、個人の内面（水仙）が外部環境へ漏洩し始める。自己の崩壊はディラック・フェルミオンの局在化制御によって予測可能な軌跡を描き、孤独な魂はトポロジカル絶縁体の相転移プロセスへと溶け込んでいく。文学的「絶望」は、量子力学的な非平衡状態における情報の散逸と再構築として記述される。",
+    "char_count": 4640,
+    "narration_file": "139_水仙_narration.txt",
+    "full_file": "139_水仙_full.txt",
+    "original_md_file": "139_水仙.md"
+  },
+  {
+    "work_no": 140,
+    "work_id": "kyusei-seirinzu",
+    "title": "西林図",
+    "subtitle": "量子多体問題における幾何学的迷宮",
+    "attribution": "",
+    "original_author": "久生十蘭",
+    "original_title": "西林図",
+    "aozora_url": "https://www.aozora.gr.jp/cards/001224/card46081.html",
+    "modern_tech": "理研・東京大学：超伝導量子ビットを用いた多体相互作用シミュレーション・極低温下でのスピン軌道トルクによる格子構造の動的変容計測",
+    "summary": "西林図に描かれた複雑な結晶状の模様は、高次元リー群における非可換的な幾何学構造と、超伝導量子ビット上で再現される多体相互作用の「歪み」として再定義される。主人公である物理学者は、理研の極低温環境下で、微細なスピン軌道トルクが引き起こす格子構造の動的変容を観測する中で、西林図の模様が単なる意匠ではなく、量子多体問題における特異点への経路を示す地図として機能していることに気づく。結晶の歪みが自己組織化する過程で、物質の相転移と「個」の崩壊・再構築が同時進行し、観測者は高次元多様体上のトポロジカル欠陥へと没入していく。",
+    "char_count": 5067,
+    "narration_file": "140_西林図_narration.txt",
+    "full_file": "140_西林図_full.txt",
+    "original_md_file": "140_西林図.md"
+  },
+  {
+    "work_no": 141,
+    "work_id": "dazai-juunigatsu-youka",
+    "title": "十二月八日",
+    "subtitle": "量子相転移による自我の再構成",
+    "attribution": "",
+    "original_author": "太宰治",
+    "original_title": "十二月八日",
+    "aozora_url": "https://www.aozora.gr.jp/cards/000035/card253.html",
+    "modern_tech": "RIKEN・東大・量子多体問題における強相関電子系ダイナミクス（Dynamical Mean-Field Theory）および、極低温下での非平衡統計力学に基づく時間発展シミュレーション技術",
+    "summary": "ある冬の夜、個人の意識を「高次元結晶格子」としてモデル化した実験が失敗に終わる。被験者は自身の記憶と感情を、量子多体問題における強相関電子系の動態として再定義し、絶望的な自己崩壊へ向かう過程を観測される。非可換群の共鳴によって「自我」という安定した構造が破綻し、不完全性の原理に従って情報が散逸する現象は、極低温下での非平衡統計力学に基づく時間発展シミュレーションにより精密に記録された。孤独な内省は、高次元多様体上の動的トポロジカル欠陥へと転換され、科学的な冷徹さと文学的な破滅の美学が交錯する。",
+    "char_count": 4315,
+    "narration_file": "141_十二月八日_narration.txt",
+    "full_file": "141_十二月八日_full.txt",
+    "original_md_file": "141_十二月八日.md"
   }
 ]
