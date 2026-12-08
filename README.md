@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成**: Mac mini M4 ローカルAI（Ollama `qwen2.5:14b` / `gemma4:12b` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の商用生成AI APIは一切使用せず、すべてローカル環境で執筆・画像生成を行っています。
-- **収録作品数**: 全 **143** 作品（うち挿絵付き **143** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-08 15:33 JST）
+- **収録作品数**: 全 **146** 作品（うち挿絵付き **146** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-08 19:54 JST）
 
 ---
 
@@ -14,6 +14,9 @@
 
 | No. | リブート小説タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | 原典作品（青空文庫） | 導入した現代先端科学技術 | 文字数 |
 |:---:|:---|:---:|:---:|:---:|:---|:---|---:|
+| 146 | **[茸の舞姫――結晶構造の動的欠陥による意識のデコヒーレンス](content/2026-12-08_kyoka_take_no_mahime.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyoka-take-no-mahime.html) | [📄原稿](content/2026-12-08_kyoka_take_no_mahime.md) | [🎨挿絵](content/2026-12-08_kyoka_take_no_mahime.png) | 泉鏡花[『茸の舞姫』](https://www.aozora.gr.jp/cards/000050/card3657.html) | 京都大学・東大 結晶成長制御技術×超高次元リー群幾何学×磁気スキルミオン位相制御・ナノスケール動的欠陥解析 | 6,375字 |
+| 145 | **[自殺――量子デコヒーレンスによる存在論的消失](content/2026-12-08_ran_jisatsu.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/ran-jisatsu.html) | [📄原稿](content/2026-12-08_ran_jisatsu.md) | [🎨挿絵](content/2026-12-08_ran_jisatsu.png) | 蘭郁二郎[『自殺』](https://www.aozora.gr.jp/cards/000325/card43434.html) | 理研（RIKEN）・量子コンピューティング×極低温超伝導回路におけるトポロジカル量子ビットのデコヒーレンス解析・非線形動力学に基づく状態遷移の確率密度関数抽出 | 6,643字 |
+| 144 | **[泡沫の記――存在論的情報喪失の特異点](content/2026-12-08_kyusei_utakata_no_ki.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyusei-utakata-no-ki.html) | [📄原稿](content/2026-12-08_kyusei_utakata_no_ki.md) | [🎨挿絵](content/2026-12-08_kyusei_utakata_no_ki.png) | 久生十蘭[『泡沫の記』](https://www.aozora.gr.jp/cards/001224/card46113.html) | 理研RIKEN・次世代シュレディンガー方程式多体相互作用シミュレータ・超高速動的トポロジカル欠陥制御・量子もつれに基づくエントロピー漸近不変性解析 | 6,139字 |
 | 143 | **[十二月八日――量子相転移による自我の再構成](content/2026-12-07_dazai_juunigatsu_youka.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/dazai-juunigatsu-youka.html) | [📄原稿](content/2026-12-07_dazai_juunigatsu_youka.md) | [🎨挿絵](content/2026-12-07_dazai_juunigatsu_youka.png) | 太宰治[『十二月八日』](https://www.aozora.gr.jp/cards/000035/card253.html) | RIKEN・東大・量子多体問題における強相関電子系ダイナミクス（Dynamical Mean-Field Theory）および、極低温下での非平衡統計力学に基づく時間発展シミュレーション技術 | 6,353字 |
 | 142 | **[西林図――量子多体問題における幾何学的迷宮](content/2026-12-07_kyusei_seirinzu.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyusei-seirinzu.html) | [📄原稿](content/2026-12-07_kyusei_seirinzu.md) | [🎨挿絵](content/2026-12-07_kyusei_seirinzu.png) | 久生十蘭[『西林図』](https://www.aozora.gr.jp/cards/001224/card46081.html) | 理研・東京大学：超伝導量子ビットを用いた多体相互作用シミュレーション・極低温下でのスピン軌道トルクによる格子構造の動的変容計測 | 6,898字 |
 | 141 | **[水仙――量子共鳴する魂の散逸](content/2026-12-07_dazai_mizusen.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/dazai-mizusen.html) | [📄原稿](content/2026-12-07_dazai_mizusen.md) | [🎨挿絵](content/2026-12-07_dazai_mizusen.png) | 太宰治[『水仙』](https://www.aozora.gr.jp/cards/000035/card2272.html) | 理研・東大超伝導量子ビットによる多体波動関数のコヒーレンス維持、およびディラック・フェルミオンの局在化制御を用いた「自己」の再定義 | 6,641字 |
