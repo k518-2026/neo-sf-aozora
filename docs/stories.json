@@ -1,5 +1,41 @@
 [
   {
+    "no": 146,
+    "work_id": "kyoka-take-no-mahime",
+    "title": "茸の舞姫――結晶構造の動的欠陥による意識のデコヒーレンス",
+    "original_title": "茸の舞姫",
+    "original_author": "泉鏡花",
+    "modern_tech": "京都大学・東大 結晶成長制御技術×超高次元リー群幾何学×磁気スキルミオン位相制御・ナノスケール動的欠陥解析",
+    "has_image": true,
+    "url": "stories/kyoka-take-no-mahime.html",
+    "image": "assets/images/kyoka-take-no-mahime.png",
+    "char_count": 6375
+  },
+  {
+    "no": 145,
+    "work_id": "ran-jisatsu",
+    "title": "自殺――量子デコヒーレンスによる存在論的消失",
+    "original_title": "自殺",
+    "original_author": "蘭郁二郎",
+    "modern_tech": "理研（RIKEN）・量子コンピューティング×極低温超伝導回路におけるトポロジカル量子ビットのデコヒーレンス解析・非線形動力学に基づく状態遷移の確率密度関数抽出",
+    "has_image": true,
+    "url": "stories/ran-jisatsu.html",
+    "image": "assets/images/ran-jisatsu.png",
+    "char_count": 6643
+  },
+  {
+    "no": 144,
+    "work_id": "kyusei-utakata-no-ki",
+    "title": "泡沫の記――存在論的情報喪失の特異点",
+    "original_title": "泡沫の記",
+    "original_author": "久生十蘭",
+    "modern_tech": "理研RIKEN・次世代シュレディンガー方程式多体相互作用シミュレータ・超高速動的トポロジカル欠陥制御・量子もつれに基づくエントロピー漸近不変性解析",
+    "has_image": true,
+    "url": "stories/kyusei-utakata-no-ki.html",
+    "image": "assets/images/kyusei-utakata-no-ki.png",
+    "char_count": 6139
+  },
+  {
     "no": 143,
     "work_id": "dazai-juunigatsu-youka",
     "title": "十二月八日――量子相転移による自我の再構成",
