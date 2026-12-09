@@ -1542,5 +1542,19 @@
       "Brambilla, M., Ferrante, E., Birattari, M., Dorigo, M. (2013). Swarm robotics: a review from the swarm engineering perspective. *Swarm Intelligence*, 7(1), 1-41.",
       "Saerens, S. M. G., Delvaux, F. R., Verstrepen, K. J., Thevelein, J. M. (2010). Production and biological function of volatile esters in"
     ]
+  },
+  {
+    "work_id": "nakajima-deshi",
+    "original_title": "弟子",
+    "original_author": "中島敦",
+    "reboot_title": "弟子――ビザンチン・プロトコルの殉職",
+    "posted_at": "2026-12-09T13:19:45.356648+09:00",
+    "file_path": "content/2026-10-31_nakajima_deshi.md",
+    "status": "publish",
+    "references": [
+      "Lee, J. (2025). InstructPatentGPT: training patent language models to follow instructions with human feedback. *Artificial Intelligence and Law*, 33(3), 739-782.",
+      "Liu, J., Feng, W., Huang, M., Feng, S., Zhang, Y. (2023). Grouped Multilayer Practical Byzantine Fault Tolerance Algorithm: A Practical Byzantine Fault Tolerance Consensus Algorithm Optimized for Digital Asset Trading Scenarios. *Sensors*, 23(21), 8903.",
+      "Lebedev, M. A., Nicolelis, M. A. L. (2006). Brain–machine interfaces: past, present and future. *Trends in Neurosciences*, 29(9), 536-546."
+    ]
   }
 ]
