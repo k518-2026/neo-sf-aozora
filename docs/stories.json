@@ -1,5 +1,41 @@
 [
   {
+    "no": 149,
+    "work_id": "yumenokyuusaku-s-misaki-seiyou-fujin-shokusatsu-jiken",
+    "title": "Ｓ岬西洋婦人絞殺事件――量子もつれ状態における愛の位相空間",
+    "original_title": "Ｓ岬西洋婦人絞殺事件",
+    "original_author": "夢野久作",
+    "modern_tech": "理化学研究所（RIKEN）・量子ビット操作技術を用いた高精度計算機によるマルチエージェント系における因果律の遡及的シミュレーション・非線形動的グラフ理論に基づく証拠情報の位相空間解析",
+    "has_image": true,
+    "url": "stories/yumenokyuusaku-s-misaki-seiyou-fujin-shokusatsu-jiken.html",
+    "image": "assets/images/yumenokyuusaku-s-misaki-seiyou-fujin-shokusatsu-jiken.png",
+    "char_count": 6424
+  },
+  {
+    "no": 148,
+    "work_id": "yokomitsu-jikan",
+    "title": "時間――非可換な現在と量子化された記憶の再構成",
+    "original_title": "時間",
+    "original_author": "横光利一",
+    "modern_tech": "理化学研究所(RIKEN)・光格子時計による秒単位での重力赤方偏移計測および、量子コヒーレンス維持下における非可換な時間軸の動的トポロジカル欠陥分析",
+    "has_image": true,
+    "url": "stories/yokomitsu-jikan.html",
+    "image": "assets/images/yokomitsu-jikan.png",
+    "char_count": 6559
+  },
+  {
+    "no": 147,
+    "work_id": "hori-banka",
+    "title": "晩夏――記憶の量子相転移と散逸する情熱",
+    "original_title": "晩夏",
+    "original_author": "堀辰雄",
+    "modern_tech": "理化学研究所（RIKEN）極低温超伝導体におけるトポロジカル表面状態の動的制御技術・非可換群幾何学を用いた多体相互作用モデルによる情報喪失の数学的記述・量子デコヒーレンス下でのナノスケール時空歪曲シミュレーション",
+    "has_image": true,
+    "url": "stories/hori-banka.html",
+    "image": "assets/images/hori-banka.png",
+    "char_count": 6474
+  },
+  {
     "no": 146,
     "work_id": "kyoka-take-no-mahime",
     "title": "茸の舞姫――結晶構造の動的欠陥による意識のデコヒーレンス",
