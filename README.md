@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成**: Mac mini M4 ローカルAI（Ollama `qwen2.5:14b` / `gemma4:12b` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の商用生成AI APIは一切使用せず、すべてローカル環境で執筆・画像生成を行っています。
-- **収録作品数**: 全 **146** 作品（うち挿絵付き **146** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-09 13:19 JST）
+- **収録作品数**: 全 **149** 作品（うち挿絵付き **149** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-09 22:23 JST）
 
 ---
 
@@ -14,6 +14,9 @@
 
 | No. | リブート小説タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | 原典作品（青空文庫） | 導入した現代先端科学技術 | 文字数 |
 |:---:|:---|:---:|:---:|:---:|:---|:---|---:|
+| 149 | **[Ｓ岬西洋婦人絞殺事件――量子もつれ状態における愛の位相空間](content/2026-12-09_yumenokyuusaku_s_misaki_seiyou_fujin_shokusatsu_jiken.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/yumenokyuusaku-s-misaki-seiyou-fujin-shokusatsu-jiken.html) | [📄原稿](content/2026-12-09_yumenokyuusaku_s_misaki_seiyou_fujin_shokusatsu_jiken.md) | [🎨挿絵](content/2026-12-09_yumenokyuusaku_s_misaki_seiyou_fujin_shokusatsu_jiken.png) | 夢野久作[『Ｓ岬西洋婦人絞殺事件』](https://www.aozora.gr.jp/cards/000096/card2116.html) | 理化学研究所（RIKEN）・量子ビット操作技術を用いた高精度計算機によるマルチエージェント系における因果律の遡及的シミュレーション・非線形動的グラフ理論に基づく証拠情報の位相空間解析 | 6,424字 |
+| 148 | **[時間――非可換な現在と量子化された記憶の再構成](content/2026-12-09_yokomitsu_jikan.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/yokomitsu-jikan.html) | [📄原稿](content/2026-12-09_yokomitsu_jikan.md) | [🎨挿絵](content/2026-12-09_yokomitsu_jikan.png) | 横光利一[『時間』](https://www.aozora.gr.jp/cards/000168/card906.html) | 理化学研究所(RIKEN)・光格子時計による秒単位での重力赤方偏移計測および、量子コヒーレンス維持下における非可換な時間軸の動的トポロジカル欠陥分析 | 6,559字 |
+| 147 | **[晩夏――記憶の量子相転移と散逸する情熱](content/2026-12-09_hori_banka.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/hori-banka.html) | [📄原稿](content/2026-12-09_hori_banka.md) | [🎨挿絵](content/2026-12-09_hori_banka.png) | 堀辰雄[『晩夏』](https://www.aozora.gr.jp/cards/001030/card4799.html) | 理化学研究所（RIKEN）極低温超伝導体におけるトポロジカル表面状態の動的制御技術・非可換群幾何学を用いた多体相互作用モデルによる情報喪失の数学的記述・量子デコヒーレンス下でのナノスケール時空歪曲シミュレーション | 6,474字 |
 | 146 | **[茸の舞姫――結晶構造の動的欠陥による意識のデコヒーレンス](content/2026-12-08_kyoka_take_no_mahime.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyoka-take-no-mahime.html) | [📄原稿](content/2026-12-08_kyoka_take_no_mahime.md) | [🎨挿絵](content/2026-12-08_kyoka_take_no_mahime.png) | 泉鏡花[『茸の舞姫』](https://www.aozora.gr.jp/cards/000050/card3657.html) | 京都大学・東大 結晶成長制御技術×超高次元リー群幾何学×磁気スキルミオン位相制御・ナノスケール動的欠陥解析 | 6,375字 |
 | 145 | **[自殺――量子デコヒーレンスによる存在論的消失](content/2026-12-08_ran_jisatsu.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/ran-jisatsu.html) | [📄原稿](content/2026-12-08_ran_jisatsu.md) | [🎨挿絵](content/2026-12-08_ran_jisatsu.png) | 蘭郁二郎[『自殺』](https://www.aozora.gr.jp/cards/000325/card43434.html) | 理研（RIKEN）・量子コンピューティング×極低温超伝導回路におけるトポロジカル量子ビットのデコヒーレンス解析・非線形動力学に基づく状態遷移の確率密度関数抽出 | 6,643字 |
 | 144 | **[泡沫の記――存在論的情報喪失の特異点](content/2026-12-08_kyusei_utakata_no_ki.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyusei-utakata-no-ki.html) | [📄原稿](content/2026-12-08_kyusei_utakata_no_ki.md) | [🎨挿絵](content/2026-12-08_kyusei_utakata_no_ki.png) | 久生十蘭[『泡沫の記』](https://www.aozora.gr.jp/cards/001224/card46113.html) | 理研RIKEN・次世代シュレディンガー方程式多体相互作用シミュレータ・超高速動的トポロジカル欠陥制御・量子もつれに基づくエントロピー漸近不変性解析 | 6,139字 |
