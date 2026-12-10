@@ -1556,5 +1556,19 @@
       "Liu, J., Feng, W., Huang, M., Feng, S., Zhang, Y. (2023). Grouped Multilayer Practical Byzantine Fault Tolerance Algorithm: A Practical Byzantine Fault Tolerance Consensus Algorithm Optimized for Digital Asset Trading Scenarios. *Sensors*, 23(21), 8903.",
       "Lebedev, M. A., Nicolelis, M. A. L. (2006). Brain–machine interfaces: past, present and future. *Trends in Neurosciences*, 29(9), 536-546."
     ]
+  },
+  {
+    "work_id": "dazai-hifu-to-kokoro",
+    "original_title": "皮膚と心",
+    "original_author": "太宰治",
+    "reboot_title": "皮膚と心――完璧なる虚飾の崩壊",
+    "posted_at": "2026-12-10T17:35:37.540741+09:00",
+    "file_path": "content/2026-10-31_dazai_hifu_to_kokoro.md",
+    "status": "publish",
+    "references": [
+      "Someya, T., Sekitani, T., Iba, S., Kato, Y., Kawaguchi, H., Sakurai, T. (2004). A large-area, flexible pressure sensor matrix with organic field-effect transistors for artificial skin applications. *Proceedings of the National Academy of Sciences*, 101(27), 9966-9970.",
+      "Feusner, J. D., Townsend, J., Bystritsky, A., Bookheimer, S. (2007). Visual Information Processing of Faces in Body Dysmorphic Disorder. *Archives of General Psychiatry*, 64(12), 1417.",
+      "Farokhzad, O. C., Langer, R. (2009). Impact of Nanotechnology on Drug Delivery. *ACS Nano*, 3(1), 16-20."
+    ]
   }
 ]
