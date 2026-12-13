@@ -1,5 +1,41 @@
 [
   {
+    "no": 152,
+    "work_id": "mori-hebi",
+    "title": "蛇――幾何学的特異点に潜む偽装の意識",
+    "original_title": "蛇",
+    "original_author": "森鴎外",
+    "modern_tech": "理研RIEC・東京大学・京都大学による超伝導量子ビットにおける非可換群の幾何学的特異点制御および、動的トポロジカル絶縁体への相転移プロセス解析",
+    "has_image": true,
+    "url": "stories/mori-hebi.html",
+    "image": "assets/images/mori-hebi.png",
+    "char_count": 6968
+  },
+  {
+    "no": 151,
+    "work_id": "umino-neonyokocho-satsujin-jiken",
+    "title": "ネオン横丁殺人事件――量子もつれで解き明かす偽証の位相空間",
+    "original_title": "ネオン横丁殺人事件",
+    "original_author": "海野十三",
+    "modern_tech": "NICT・超高精度時空間同期技術を用いたマルチパス伝播遅延解析と、東京大学・量子もつれベースの完全秘匿通信プロトコルによる『証拠』の真正性検証",
+    "has_image": true,
+    "url": "stories/umino-neonyokocho-satsujin-jiken.html",
+    "image": "assets/images/umino-neonyokocho-satsujin-jiken.png",
+    "char_count": 7045
+  },
+  {
+    "no": 150,
+    "work_id": "kyoka-issunkei",
+    "title": "一寸怪――量子ビットの境界に潜む幽霊",
+    "original_title": "一寸怪",
+    "original_author": "泉鏡花",
+    "modern_tech": "東京大学・理化学研究所RIKEN：超伝導回路を用いたトポロジカル量子コンピュータの実装およびエラー訂正符号の動的幾何学解析",
+    "has_image": true,
+    "url": "stories/kyoka-issunkei.html",
+    "image": "assets/images/kyoka-issunkei.png",
+    "char_count": 7260
+  },
+  {
     "no": 149,
     "work_id": "yumenokyuusaku-s-misaki-seiyou-fujin-shokusatsu-jiken",
     "title": "Ｓ岬西洋婦人絞殺事件――量子もつれ状態における愛の位相空間",
