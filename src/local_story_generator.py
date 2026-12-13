@@ -29,22 +29,24 @@ FALLBACK_OLLAMA_HOSTS = [
     "http://rtx5060lp:11434",
     "http://192.168.128.62:11434",
 ]
-DEFAULT_LOCAL_MODEL = "shosetsu"
-DEFAULT_SECONDARY_MODEL = "shosetsu"
-DEFAULT_WRITER_MODEL = "shosetsu"
+DEFAULT_LOCAL_MODEL = "shosetsu-qat"
+DEFAULT_SECONDARY_MODEL = "shosetsu-qat"
+DEFAULT_WRITER_MODEL = "shosetsu-qat"
 DEFAULT_DRAW_THINGS_HOST = "http://192.168.128.59:7860"
 
 # Preferred local models in priority order if user hasn't explicitly forced one
 PREFERRED_LOCAL_MODELS = [
+    "shosetsu-qat:latest",
+    "shosetsu-qat",
     "shosetsu:latest",
     "shosetsu",
     "gemma3:27b",
     "qwen2.5:32b",
+    "gemma4:12b-it-qat",
     "gemma4:12b",
     "qwen3:14b",
     "qwen2.5:14b",
     "gemma3:12b",
-    "qwen3.5:9b",
     "gemma2:9b",
     "llama3.1:8b",
     "qwen2.5:7b",
@@ -1105,7 +1107,7 @@ class LocalStoryGenerator:
             for inst in installed:
                 if inst.startswith(self.writer_model.split(":")[0]):
                     return inst
-        for cand in ("shosetsu:latest", "shosetsu", "gemma4:12b", "gemma2:9b", "qwen3.5:9b", "qwen2.5:14b"):
+        for cand in ("shosetsu-qat:latest", "shosetsu-qat", "shosetsu:latest", "shosetsu", "gemma4:12b-it-qat", "gemma4:12b", "gemma2:9b", "qwen2.5:14b"):
             if cand in installed:
                 return cand
         return self.resolve_model_name()
@@ -1845,7 +1847,7 @@ tags: ["SF", "青空文庫", "{work['author']}", "最先端科学", "{theme_info
         reboot_title: str = "",
     ) -> str:
         """
-        Uses `gemma4:12b` (Writer) on Mac mini M4 Ollama to translate the sci-fi reboot novel's
+        Uses `gemma4:12b` (Writer) on rtx5060lp Ollama to translate the sci-fi reboot novel's
         most visually iconic scene into a concise, descriptive English image generation prompt
         for FLUX.2 [klein] 4B.
         """
@@ -2011,8 +2013,8 @@ Based on the following Japanese sci-fi reboot novel (inspired by Aozora Bunko li
         to reliably design `count` new Neo-SF Aozora catalog entries.
         """
         installed = self.get_installed_models()
-        _want = os.getenv("NOVEL_PLANNER_MODEL", "shosetsu:latest")  # 2026-12-04 ユーザー指示: あらすじも shosetsu
-        planner_model = _want if _want in installed else ("qwen3.5:9b" if "qwen3.5:9b" in installed else self.resolve_model_name())
+        _want = os.getenv("NOVEL_PLANNER_MODEL", "shosetsu-qat:latest")  # 2026-12-04 ユーザー指示: あらすじも shosetsu
+        planner_model = _want if _want in installed else ("gemma4:12b-it-qat" if "gemma4:12b-it-qat" in installed else self.resolve_model_name())
         existing_ids = {w.get("id", "") for w in existing_catalog}
         existing_titles = {w.get("title", "") for w in existing_catalog}
 

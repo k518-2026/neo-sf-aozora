@@ -2,7 +2,7 @@ param(
     [int]$Count = 1,
     [string]$HostUrl = "http://rtx5060lp:11434",
     [string]$DrawThingsHost = "http://192.168.128.59:7860",
-    [string]$Model = "shosetsu",
+    [string]$Model = "shosetsu-qat",
     [string]$Role = "lan-dispatch",
     [switch]$GenerateImages,
     [switch]$DailyQuota,

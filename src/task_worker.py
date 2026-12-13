@@ -34,7 +34,7 @@ DEFAULT_ROLES_CONFIG = {
         "role": "writer_primary",
         "host": "http://rtx5060lp:11434",
         "fallback_host": "http://192.168.128.62:11434",
-        "model": "shosetsu",
+        "model": "shosetsu-qat",
         "daily_quota": 3,
         "description": "【専用執筆LLM】青空文庫SFリブート小説本文・技術解説を執筆（Ollama shosetsu）",
     },
@@ -43,7 +43,7 @@ DEFAULT_ROLES_CONFIG = {
         "role": "writer_secondary",
         "host": "http://rtx5060lp:11434",
         "fallback_host": "http://192.168.128.62:11434",
-        "model": "shosetsu",
+        "model": "shosetsu-qat",
         "daily_quota": 0,
         "description": "【休止中】執筆はすべて rtx5060lp に集約",
     },
@@ -52,8 +52,6 @@ DEFAULT_ROLES_CONFIG = {
         "role": "illustrator",
         "host": "http://kenomac-mini:7860",
         "fallback_host": "http://192.168.128.59:7860",
-        "ollama_host": "http://kenomac-mini:11434",
-        "fallback_ollama_host": "http://192.168.128.59:11434",
         "model": "flux_2_klein_base_4b_i8x.ckpt",
         "daily_quota": 5,
         "description": "【挿絵生成＆Web公開】FLUX.2 挿絵生成（content/*.png）＆ GitHub Pages（docs/・archive/）ビルド更新",
@@ -551,7 +549,7 @@ def run_writer_role(
 
         active_node = "rtx5060lp"
         active_host = rtx_host
-        active_model = rtx_cfg.get("model", "shosetsu")
+        active_model = rtx_cfg.get("model", "shosetsu-qat")
         logger.info(f"[Dedicated Writer] 専用執筆LLM『rtx5060lp ({active_host})』で執筆します。({active_model})")
 
         local_gen = LocalStoryGenerator(
@@ -633,13 +631,11 @@ def run_illustrator_role(
 
     ollama_host = resolve_reachable_url(
         [
-            role_cfg.get("ollama_host", "http://kenomac-mini:11434"),
-            role_cfg.get("fallback_ollama_host", "http://192.168.128.59:11434"),
             "http://localhost:11434",
             os.getenv("OLLAMA_HOST", "http://rtx5060lp:11434"),
         ],
         "/api/tags",
-    ) or "http://kenomac-mini:11434"
+    ) or "http://rtx5060lp:11434"
 
     local_gen = LocalStoryGenerator(
         ollama_host=ollama_host,

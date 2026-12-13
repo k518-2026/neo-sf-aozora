@@ -35,7 +35,7 @@ from typing import List, Optional, Tuple
 logger = logging.getLogger("draft-quality")
 
 FIX_HOST = os.getenv("DRAFT_FIX_HOST", "http://192.168.128.62:11434")  # rtx5060lp
-FIX_MODEL = os.getenv("DRAFT_FIX_MODEL", "shosetsu:latest")
+FIX_MODEL = os.getenv("DRAFT_FIX_MODEL", "shosetsu-qat:latest")
 FIX_TIMEOUT = 300
 MAX_FIX_PARAGRAPHS = 20
 

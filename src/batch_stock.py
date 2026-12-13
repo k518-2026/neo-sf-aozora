@@ -119,7 +119,7 @@ def main():
     parser.add_argument(
         "--host",
         default=None,
-        help="Ollama server URL (default: http://rtx5060lp:11434 with fallback to http://kenomac-mini:11434)"
+        help="Ollama server URL (default: http://rtx5060lp:11434)"
     )
     parser.add_argument(
         "--draw-things-host",
@@ -129,7 +129,7 @@ def main():
     parser.add_argument(
         "--model", "-m",
         default=None,
-        help="Ollama model name (e.g., qwen2.5:14b, gemma4:12b, qwen3.5:9b)"
+        help="Ollama model name (e.g., shosetsu-qat, gemma4:12b-it-qat)"
     )
     parser.add_argument(
         "--ending",
@@ -200,8 +200,8 @@ def main():
     )
     if not local_gen.is_ollama_running():
         logger.error(
-            f"Ollama server on Mac mini M4 is not reachable at {local_gen.ollama_host}. "
-            "Please make sure Ollama is running on Mac mini M4 (`OLLAMA_HOST=0.0.0.0:11434 ollama serve`)."
+            f"Ollama server (rtx5060lp) is not reachable at {local_gen.ollama_host}. "
+            "Please make sure Ollama is running on rtx5060lp (http://192.168.128.62:11434)."
         )
         sys.exit(1)
 
