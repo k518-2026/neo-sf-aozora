@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成**: Mac mini M4 ローカルAI（Ollama `qwen2.5:14b` / `gemma4:12b` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の商用生成AI APIは一切使用せず、すべてローカル環境で執筆・画像生成を行っています。
-- **収録作品数**: 全 **149** 作品（うち挿絵付き **149** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-12 19:18 JST）
+- **収録作品数**: 全 **152** 作品（うち挿絵付き **152** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-13 16:00 JST）
 
 ---
 
@@ -14,6 +14,9 @@
 
 | No. | リブート小説タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | 原典作品（青空文庫） | 導入した現代先端科学技術 | 文字数 |
 |:---:|:---|:---:|:---:|:---:|:---|:---|---:|
+| 152 | **[蛇――幾何学的特異点に潜む偽装の意識](content/2026-12-13_mori_hebi.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/mori-hebi.html) | [📄原稿](content/2026-12-13_mori_hebi.md) | [🎨挿絵](content/2026-12-13_mori_hebi.png) | 森鴎外[『蛇』](https://www.aozora.gr.jp/cards/000129/card55722.html) | 理研RIEC・東京大学・京都大学による超伝導量子ビットにおける非可換群の幾何学的特異点制御および、動的トポロジカル絶縁体への相転移プロセス解析 | 6,968字 |
+| 151 | **[ネオン横丁殺人事件――量子もつれで解き明かす偽証の位相空間](content/2026-12-13_umino_neonyokocho_satsujin_jiken.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/umino-neonyokocho-satsujin-jiken.html) | [📄原稿](content/2026-12-13_umino_neonyokocho_satsujin_jiken.md) | [🎨挿絵](content/2026-12-13_umino_neonyokocho_satsujin_jiken.png) | 海野十三[『ネオン横丁殺人事件』](https://www.aozora.gr.jp/cards/000160/card1236.html) | NICT・超高精度時空間同期技術を用いたマルチパス伝播遅延解析と、東京大学・量子もつれベースの完全秘匿通信プロトコルによる『証拠』の真正性検証 | 7,045字 |
+| 150 | **[一寸怪――量子ビットの境界に潜む幽霊](content/2026-12-13_kyoka_issunkei.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyoka-issunkei.html) | [📄原稿](content/2026-12-13_kyoka_issunkei.md) | [🎨挿絵](content/2026-12-13_kyoka_issunkei.png) | 泉鏡花[『一寸怪』](https://www.aozora.gr.jp/cards/000050/card47337.html) | 東京大学・理化学研究所RIKEN：超伝導回路を用いたトポロジカル量子コンピュータの実装およびエラー訂正符号の動的幾何学解析 | 7,260字 |
 | 149 | **[Ｓ岬西洋婦人絞殺事件――量子もつれ状態における愛の位相空間](content/2026-12-09_yumenokyuusaku_s_misaki_seiyou_fujin_shokusatsu_jiken.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/yumenokyuusaku-s-misaki-seiyou-fujin-shokusatsu-jiken.html) | [📄原稿](content/2026-12-09_yumenokyuusaku_s_misaki_seiyou_fujin_shokusatsu_jiken.md) | [🎨挿絵](content/2026-12-09_yumenokyuusaku_s_misaki_seiyou_fujin_shokusatsu_jiken.png) | 夢野久作[『Ｓ岬西洋婦人絞殺事件』](https://www.aozora.gr.jp/cards/000096/card2116.html) | 理化学研究所（RIKEN）・量子ビット操作技術を用いた高精度計算機によるマルチエージェント系における因果律の遡及的シミュレーション・非線形動的グラフ理論に基づく証拠情報の位相空間解析 | 6,424字 |
 | 148 | **[時間――非可換な現在と量子化された記憶の再構成](content/2026-12-09_yokomitsu_jikan.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/yokomitsu-jikan.html) | [📄原稿](content/2026-12-09_yokomitsu_jikan.md) | [🎨挿絵](content/2026-12-09_yokomitsu_jikan.png) | 横光利一[『時間』](https://www.aozora.gr.jp/cards/000168/card906.html) | 理化学研究所(RIKEN)・光格子時計による秒単位での重力赤方偏移計測および、量子コヒーレンス維持下における非可換な時間軸の動的トポロジカル欠陥分析 | 6,559字 |
 | 147 | **[晩夏――記憶の量子相転移と散逸する情熱](content/2026-12-09_hori_banka.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/hori-banka.html) | [📄原稿](content/2026-12-09_hori_banka.md) | [🎨挿絵](content/2026-12-09_hori_banka.png) | 堀辰雄[『晩夏』](https://www.aozora.gr.jp/cards/001030/card4799.html) | 理化学研究所（RIKEN）極低温超伝導体におけるトポロジカル表面状態の動的制御技術・非可換群幾何学を用いた多体相互作用モデルによる情報喪失の数学的記述・量子デコヒーレンス下でのナノスケール時空歪曲シミュレーション | 6,474字 |

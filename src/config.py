@@ -40,7 +40,7 @@ class SMTPConfig:
     x_webhook_url: str = ""
     wp_site_url: str = ""
     ollama_host: str = "http://rtx5060lp:11434"
-    writer_model: str = "shosetsu"
+    writer_model: str = "shosetsu-qat"
     draw_things_host: str = "http://kenomac-mini:7860"
     pause_wp: bool = False
 
@@ -69,7 +69,7 @@ def get_config() -> SMTPConfig:
         wp_site_url = os.getenv("BLOGGER_SITE_URL", "https://hardsf2026.blogspot.com/")
 
     ollama_host = os.getenv("OLLAMA_HOST", "http://rtx5060lp:11434").strip()
-    writer_model = os.getenv("OLLAMA_WRITER_MODEL", "shosetsu").strip()
+    writer_model = os.getenv("OLLAMA_WRITER_MODEL", "shosetsu-qat").strip()
     draw_things_host = os.getenv("DRAW_THINGS_HOST", "http://kenomac-mini:7860").strip()
 
     return SMTPConfig(
