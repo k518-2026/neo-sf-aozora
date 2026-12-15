@@ -1,5 +1,41 @@
 [
   {
+    "no": 155,
+    "work_id": "kokimeda-koi-wo-koisuru-hito",
+    "title": "恋を恋する人――量子相転移における自我の融解と再構築",
+    "original_title": "恋を恋する人",
+    "original_author": "国木田独歩",
+    "modern_tech": "京都大学・超伝導量子ビットを用いたコヒーレンス制御技術×NIMS（物質研究機構）における非線形結晶構造解析×高次元多様体上の動的トポロジカル絶縁体相転移プロセス",
+    "has_image": true,
+    "url": "stories/kokimeda-koi-wo-koisuru-hito.html",
+    "image": "assets/images/kokimeda-koi-wo-koisuru-hito.png",
+    "char_count": 6933
+  },
+  {
+    "no": 154,
+    "work_id": "kyoka-hakushin-no-ezu",
+    "title": "白金之絵図――量子共鳴する「美」の特異点",
+    "original_title": "白金之絵図",
+    "original_author": "泉鏡花",
+    "modern_tech": "東京大学・理研(RIKEN)による超伝導量子ビット上のトポロジカル絶縁体における動的相転移プロセスのシミュレーション、および非線形多体相互作用に基づく幾何学的欠陥の共鳴分布解析",
+    "has_image": true,
+    "url": "stories/kyoka-hakushin-no-ezu.html",
+    "image": "assets/images/kyoka-hakushin-no-ezu.png",
+    "char_count": 6890
+  },
+  {
+    "no": 153,
+    "work_id": "sakaguchi-onarasama",
+    "title": "お奈良さま――量子位相同転移による権威のデコヒーレンス",
+    "original_title": "お奈良さま",
+    "original_author": "坂口安吾",
+    "modern_tech": "京都大学・量子計算科学研究拠点：多体相互作用を考慮した非可換群のテンソルネットワーク理論を用いた「従属性」の再定義と、超伝導量子ビットにおける位相幾何学的コヒーレンス制御",
+    "has_image": true,
+    "url": "stories/sakaguchi-onarasama.html",
+    "image": "assets/images/sakaguchi-onarasama.png",
+    "char_count": 7524
+  },
+  {
     "no": 152,
     "work_id": "mori-hebi",
     "title": "蛇――幾何学的特異点に潜む偽装の意識",
