@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成**: Mac mini M4 ローカルAI（Ollama `qwen2.5:14b` / `gemma4:12b` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の商用生成AI APIは一切使用せず、すべてローカル環境で執筆・画像生成を行っています。
-- **収録作品数**: 全 **155** 作品（うち挿絵付き **155** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-16 17:59 JST）
+- **収録作品数**: 全 **158** 作品（うち挿絵付き **158** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-16 22:20 JST）
 
 ---
 
@@ -14,6 +14,9 @@
 
 | No. | リブート小説タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | 原典作品（青空文庫） | 導入した現代先端科学技術 | 文字数 |
 |:---:|:---|:---:|:---:|:---:|:---|:---|---:|
+| 158 | **[落語・教祖列伝――量子相転移による「聖域」の再構築](content/2026-12-16_sakaguchi_kyouso_retsuden.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/sakaguchi-kyouso-retsuden.html) | [📄原稿](content/2026-12-16_sakaguchi_kyouso_retsuden.md) | [🎨挿絵](content/2026-12-16_sakaguchi_kyouso_retsuden.png) | 坂口安吾[『落語・教祖列伝』](https://www.aozora.gr.jp/cards/001095/card45891.html) | 東京大学・理研における超高次元多様体上の動的トポロジカル欠陥解析と、非ユークリッド幾何学に基づく集団意識の量子相転移シミュレーション技術 | 6,980字 |
+| 157 | **[街の探偵――量子もつれ相関による「存在」の位相転移](content/2026-12-16_umino_machi_no_tantei.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/umino-machi-no-tantei.html) | [📄原稿](content/2026-12-16_umino_machi_no_tantei.md) | [🎨挿絵](content/2026-12-16_umino_machi_no_tantei.png) | 海野十三[『街の探偵』](https://www.aozora.gr.jp/cards/000160/card44721.html) | NICT（情報通信研究機構）による動的グラフ理論を用いたリアルタイム・トラッキング技術および、東京大学における超伝導量子ビットを用いた多体相互作用シミュレーションによる真実空間の位相同転移解析 | 7,262字 |
+| 156 | **[街の底――量子相転移による存在論的境界の融解](content/2026-12-16_yokomitsu_machi_no_soko.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/yokomitsu-machi-no-soko.html) | [📄原稿](content/2026-12-16_yokomitsu_machi_no_soko.md) | [🎨挿絵](content/2026-12-16_yokomitsu_machi_no_soko.png) | 横光利一[『街の底』](https://www.aozora.gr.jp/cards/000168/card4876.html) | 東京大学・理研(RIKEN)共同研究：非線形動力学における超高精度時空間測地学および動的トポロジカル絶縁体上での多体相互作用による「境界」の量子相転移解析 | 7,172字 |
 | 155 | **[恋を恋する人――量子相転移における自我の融解と再構築](content/2026-12-15_kokimeda_koi_wo_koisuru_hito.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kokimeda-koi-wo-koisuru-hito.html) | [📄原稿](content/2026-12-15_kokimeda_koi_wo_koisuru_hito.md) | [🎨挿絵](content/2026-12-15_kokimeda_koi_wo_koisuru_hito.png) | 国木田独歩[『恋を恋する人』](https://www.aozora.gr.jp/cards/000038/card327.html) | 京都大学・超伝導量子ビットを用いたコヒーレンス制御技術×NIMS（物質研究機構）における非線形結晶構造解析×高次元多様体上の動的トポロジカル絶縁体相転移プロセス | 6,933字 |
 | 154 | **[白金之絵図――量子共鳴する「美」の特異点](content/2026-12-15_kyoka_hakushin_no_ezu.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyoka-hakushin-no-ezu.html) | [📄原稿](content/2026-12-15_kyoka_hakushin_no_ezu.md) | [🎨挿絵](content/2026-12-15_kyoka_hakushin_no_ezu.png) | 泉鏡花[『白金之絵図』](https://www.aozora.gr.jp/cards/000050/card3656.html) | 東京大学・理研(RIKEN)による超伝導量子ビット上のトポロジカル絶縁体における動的相転移プロセスのシミュレーション、および非線形多体相互作用に基づく幾何学的欠陥の共鳴分布解析 | 6,890字 |
 | 153 | **[お奈良さま――量子位相同転移による権威のデコヒーレンス](content/2026-12-15_sakaguchi_onarasama.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/sakaguchi-onarasama.html) | [📄原稿](content/2026-12-15_sakaguchi_onarasama.md) | [🎨挿絵](content/2026-12-15_sakaguchi_onarasama.png) | 坂口安吾[『お奈良さま』](https://www.aozora.gr.jp/cards/001095/card42974.html) | 京都大学・量子計算科学研究拠点：多体相互作用を考慮した非可換群のテンソルネットワーク理論を用いた「従属性」の再定義と、超伝導量子ビットにおける位相幾何学的コヒーレンス制御 | 7,524字 |
