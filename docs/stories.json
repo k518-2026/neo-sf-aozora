@@ -1,5 +1,41 @@
 [
   {
+    "no": 158,
+    "work_id": "sakaguchi-kyouso-retsuden",
+    "title": "落語・教祖列伝――量子相転移による「聖域」の再構築",
+    "original_title": "落語・教祖列伝",
+    "original_author": "坂口安吾",
+    "modern_tech": "東京大学・理研における超高次元多様体上の動的トポロジカル欠陥解析と、非ユークリッド幾何学に基づく集団意識の量子相転移シミュレーション技術",
+    "has_image": true,
+    "url": "stories/sakaguchi-kyouso-retsuden.html",
+    "image": "assets/images/sakaguchi-kyouso-retsuden.png",
+    "char_count": 6980
+  },
+  {
+    "no": 157,
+    "work_id": "umino-machi-no-tantei",
+    "title": "街の探偵――量子もつれ相関による「存在」の位相転移",
+    "original_title": "街の探偵",
+    "original_author": "海野十三",
+    "modern_tech": "NICT（情報通信研究機構）による動的グラフ理論を用いたリアルタイム・トラッキング技術および、東京大学における超伝導量子ビットを用いた多体相互作用シミュレーションによる真実空間の位相同転移解析",
+    "has_image": true,
+    "url": "stories/umino-machi-no-tantei.html",
+    "image": "assets/images/umino-machi-no-tantei.png",
+    "char_count": 7262
+  },
+  {
+    "no": 156,
+    "work_id": "yokomitsu-machi-no-soko",
+    "title": "街の底――量子相転移による存在論的境界の融解",
+    "original_title": "街の底",
+    "original_author": "横光利一",
+    "modern_tech": "東京大学・理研(RIKEN)共同研究：非線形動力学における超高精度時空間測地学および動的トポロジカル絶縁体上での多体相互作用による「境界」の量子相転移解析",
+    "has_image": true,
+    "url": "stories/yokomitsu-machi-no-soko.html",
+    "image": "assets/images/yokomitsu-machi-no-soko.png",
+    "char_count": 7172
+  },
+  {
     "no": 155,
     "work_id": "kokimeda-koi-wo-koisuru-hito",
     "title": "恋を恋する人――量子相転移における自我の融解と再構築",
