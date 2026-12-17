@@ -1654,5 +1654,19 @@
       "Lakes, R. (1987). Foam Structures with a Negative Poisson's Ratio. *Science*, 235(4792), 1038-1040.",
       "Bendsøe, M. P. (1988). Composite Materials as a Basis for Generating Optimal Topologies in Shape Design. *Structural Optimization*, 31-37."
     ]
+  },
+  {
+    "work_id": "nakajima-meijinden",
+    "original_title": "名人伝",
+    "original_author": "中島敦",
+    "reboot_title": "名人伝――観測されることのない深淵への射手",
+    "posted_at": "2026-12-17T10:05:42.338661+09:00",
+    "file_path": "content/2026-11-10_nakajima_meijinden.md",
+    "status": "publish",
+    "references": [
+      "Misra, B., Sudarshan, E. C. G. (1976). Zeno's paradox in quantum theory. *Office of Scientific and Technical Information (OSTI)*.",
+      "Aharonov, Y., Albert, D. Z., Vaidman, L. (1988). How the result of a measurement of a component of the spin of a spin-",
+      "Zurek, W. H. (2006). Decoherence and the Transition from Quantum to Classical — Revisited. *Quantum Decoherence*, 1-31."
+    ]
   }
 ]
