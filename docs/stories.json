@@ -1,5 +1,41 @@
 [
   {
+    "no": 161,
+    "work_id": "kyoka-nyokaku",
+    "title": "女客――高次元多様体からの漏洩と、量子力学的孤独への招待",
+    "original_title": "女客",
+    "original_author": "泉鏡花",
+    "modern_tech": "東京大学・理研（RIKEN）共同開発の超伝導量子ビットを用いた高次元多様体上でのトポロジカル絶縁体解析および、動的グラフ理論に基づく多層ネットワーク上の存在論的情報喪失アルゴリズム",
+    "has_image": true,
+    "url": "stories/kyoka-nyokaku.html",
+    "image": "assets/images/kyoka-nyokaku.png",
+    "char_count": 7603
+  },
+  {
+    "no": 160,
+    "work_id": "mori-hosoki-kayi",
+    "title": "細木香以――量子もつれに溶ける自我の輪郭",
+    "original_title": "細木香以",
+    "original_author": "森鴎外",
+    "modern_tech": "理研（RIKEN）における超伝導量子ビットを用いた高次元多様体上での動的トポロジカル欠陥解析および、東北大学における多体相互作用を考慮した非可換群構造の相転移シミュレーション技術",
+    "has_image": true,
+    "url": "stories/mori-hosoki-kayi.html",
+    "image": "assets/images/mori-hosoki-kayi.png",
+    "char_count": 6879
+  },
+  {
+    "no": 159,
+    "work_id": "umino-denki-furo-kaishi",
+    "title": "電気風呂の怪死事件――量子位相空間における愛の共鳴",
+    "original_title": "電気風呂の怪死事件",
+    "original_author": "海野十三",
+    "modern_tech": "理研大規模光量子クラスタ状態計算を用いた、非線形動的グラフ理論に基づく「密室」内の局所的次元崩壊と、超伝導体におけるクーパー対のコヒーレンス崩壊に伴う意識情報の散逸構造への不可逆変換プロセス",
+    "has_image": true,
+    "url": "stories/umino-denki-furo-kaishi.html",
+    "image": "assets/images/umino-denki-furo-kaishi.png",
+    "char_count": 7024
+  },
+  {
     "no": 158,
     "work_id": "sakaguchi-kyouso-retsuden",
     "title": "落語・教祖列伝――量子相転移による「聖域」の再構築",
