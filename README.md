@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成**: Mac mini M4 ローカルAI（Ollama `qwen2.5:14b` / `gemma4:12b` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の商用生成AI APIは一切使用せず、すべてローカル環境で執筆・画像生成を行っています。
-- **収録作品数**: 全 **158** 作品（うち挿絵付き **158** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-18 08:05 JST）
+- **収録作品数**: 全 **161** 作品（うち挿絵付き **161** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-18 22:55 JST）
 
 ---
 
@@ -14,6 +14,9 @@
 
 | No. | リブート小説タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | 原典作品（青空文庫） | 導入した現代先端科学技術 | 文字数 |
 |:---:|:---|:---:|:---:|:---:|:---|:---|---:|
+| 161 | **[女客――高次元多様体からの漏洩と、量子力学的孤独への招待](content/2026-12-18_kyoka_nyokaku.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyoka-nyokaku.html) | [📄原稿](content/2026-12-18_kyoka_nyokaku.md) | [🎨挿絵](content/2026-12-18_kyoka_nyokaku.png) | 泉鏡花[『女客』](https://www.aozora.gr.jp/cards/000050/card3649.html) | 東京大学・理研（RIKEN）共同開発の超伝導量子ビットを用いた高次元多様体上でのトポロジカル絶縁体解析および、動的グラフ理論に基づく多層ネットワーク上の存在論的情報喪失アルゴリズム | 7,603字 |
+| 160 | **[細木香以――量子もつれに溶ける自我の輪郭](content/2026-12-18_mori_hosoki_kayi.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/mori-hosoki-kayi.html) | [📄原稿](content/2026-12-18_mori_hosoki_kayi.md) | [🎨挿絵](content/2026-12-18_mori_hosoki_kayi.png) | 森鴎外[『細木香以』](https://www.aozora.gr.jp/cards/000129/card4459.html) | 理研（RIKEN）における超伝導量子ビットを用いた高次元多様体上での動的トポロジカル欠陥解析および、東北大学における多体相互作用を考慮した非可換群構造の相転移シミュレーション技術 | 6,879字 |
+| 159 | **[電気風呂の怪死事件――量子位相空間における愛の共鳴](content/2026-12-18_umino_denki_furo_kaishi.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/umino-denki-furo-kaishi.html) | [📄原稿](content/2026-12-18_umino_denki_furo_kaishi.md) | [🎨挿絵](content/2026-12-18_umino_denki_furo_kaishi.png) | 海野十三[『電気風呂の怪死事件』](https://www.aozora.gr.jp/cards/000160/card1229.html) | 理研大規模光量子クラスタ状態計算を用いた、非線形動的グラフ理論に基づく「密室」内の局所的次元崩壊と、超伝導体におけるクーパー対のコヒーレンス崩壊に伴う意識情報の散逸構造への不可逆変換プロセス | 7,024字 |
 | 158 | **[落語・教祖列伝――量子相転移による「聖域」の再構築](content/2026-12-16_sakaguchi_kyouso_retsuden.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/sakaguchi-kyouso-retsuden.html) | [📄原稿](content/2026-12-16_sakaguchi_kyouso_retsuden.md) | [🎨挿絵](content/2026-12-16_sakaguchi_kyouso_retsuden.png) | 坂口安吾[『落語・教祖列伝』](https://www.aozora.gr.jp/cards/001095/card45891.html) | 東京大学・理研における超高次元多様体上の動的トポロジカル欠陥解析と、非ユークリッド幾何学に基づく集団意識の量子相転移シミュレーション技術 | 6,980字 |
 | 157 | **[街の探偵――量子もつれ相関による「存在」の位相転移](content/2026-12-16_umino_machi_no_tantei.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/umino-machi-no-tantei.html) | [📄原稿](content/2026-12-16_umino_machi_no_tantei.md) | [🎨挿絵](content/2026-12-16_umino_machi_no_tantei.png) | 海野十三[『街の探偵』](https://www.aozora.gr.jp/cards/000160/card44721.html) | NICT（情報通信研究機構）による動的グラフ理論を用いたリアルタイム・トラッキング技術および、東京大学における超伝導量子ビットを用いた多体相互作用シミュレーションによる真実空間の位相同転移解析 | 7,262字 |
 | 156 | **[街の底――量子相転移による存在論的境界の融解](content/2026-12-16_yokomitsu_machi_no_soko.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/yokomitsu-machi-no-soko.html) | [📄原稿](content/2026-12-16_yokomitsu_machi_no_soko.md) | [🎨挿絵](content/2026-12-16_yokomitsu_machi_no_soko.png) | 横光利一[『街の底』](https://www.aozora.gr.jp/cards/000168/card4876.html) | 東京大学・理研(RIKEN)共同研究：非線形動力学における超高精度時空間測地学および動的トポロジカル絶縁体上での多体相互作用による「境界」の量子相転移解析 | 7,172字 |
