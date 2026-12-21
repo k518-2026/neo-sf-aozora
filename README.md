@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成**: Mac mini M4 ローカルAI（Ollama `qwen2.5:14b` / `gemma4:12b` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の商用生成AI APIは一切使用せず、すべてローカル環境で執筆・画像生成を行っています。
-- **収録作品数**: 全 **161** 作品（うち挿絵付き **161** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-21 07:51 JST）
+- **収録作品数**: 全 **164** 作品（うち挿絵付き **164** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-21 16:41 JST）
 
 ---
 
@@ -14,6 +14,9 @@
 
 | No. | リブート小説タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | 原典作品（青空文庫） | 導入した現代先端科学技術 | 文字数 |
 |:---:|:---|:---:|:---:|:---:|:---|:---|---:|
+| 164 | **[運命――量子相関による宿命のスペクトル解析](content/2026-12-21_kokoda_unmei.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kokoda-unmei.html) | [📄原稿](content/2026-12-21_kokoda_unmei.md) | [🎨挿絵](content/2026-12-21_kokoda_unmei.png) | 幸田露伴[『運命』](https://www.aozora.gr.jp/cards/000051/card1452.html) | 超伝導量子ビットを用いた高次元多様体上の動的トポロジカル欠陥解析と、RIKEN量子計算基盤における非可換代数構造の固有値スペクトル推定（ホロノミック・ループ・アルゴリズム×JAXA高度時空間測地学） | 7,044字 |
+| 163 | **[名士訪問記――権威の位相空間における量子相転移と階層の崩壊](content/2026-12-21_umino_meishi_houmonki.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/umino-meishi-houmonki.html) | [📄原稿](content/2026-12-21_umino_meishi_houmonki.md) | [🎨挿絵](content/2026-12-21_umino_meishi_houmonki.png) | 海野十三[『名士訪問記』](https://www.aozora.gr.jp/cards/000160/card43590.html) | 東京大学・RIKENにおける動的トポロジカル幾何学と、超伝導量子ビットによる非可換群構造のリアルタイム演算を用いた社会階層の位相空間写像（量子もつれ相関解析×高次元多様体上の欠陥理論） | 6,879字 |
+| 162 | **[間諜座事件――時空の歪みに潜む多層位相空間の亡霊](content/2026-12-21_umino_kancho_jiken.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/umino-kancho-jiken.html) | [📄原稿](content/2026-12-21_umino_kancho_jiken.md) | [🎨挿絵](content/2026-12-21_umino_kancho_jiken.png) | 海野十三[『間諜座事件』](https://www.aozora.gr.jp/cards/000160/card1243.html) | 東京大学・理研共同研究による「超伝導量子ビットを用いた動的トポロジカル絶縁体における非線形グラフ理論の多層位相空間解析」および「高精度時間軸へのカシミール効果を統合した時空間測地学アルゴリズム」 | 7,376字 |
 | 161 | **[女客――高次元多様体からの漏洩と、量子力学的孤独への招待](content/2026-12-18_kyoka_nyokaku.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyoka-nyokaku.html) | [📄原稿](content/2026-12-18_kyoka_nyokaku.md) | [🎨挿絵](content/2026-12-18_kyoka_nyokaku.png) | 泉鏡花[『女客』](https://www.aozora.gr.jp/cards/000050/card3649.html) | 東京大学・理研（RIKEN）共同開発の超伝導量子ビットを用いた高次元多様体上でのトポロジカル絶縁体解析および、動的グラフ理論に基づく多層ネットワーク上の存在論的情報喪失アルゴリズム | 7,603字 |
 | 160 | **[細木香以――量子もつれに溶ける自我の輪郭](content/2026-12-18_mori_hosoki_kayi.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/mori-hosoki-kayi.html) | [📄原稿](content/2026-12-18_mori_hosoki_kayi.md) | [🎨挿絵](content/2026-12-18_mori_hosoki_kayi.png) | 森鴎外[『細木香以』](https://www.aozora.gr.jp/cards/000129/card4459.html) | 理研（RIKEN）における超伝導量子ビットを用いた高次元多様体上での動的トポロジカル欠陥解析および、東北大学における多体相互作用を考慮した非可換群構造の相転移シミュレーション技術 | 6,879字 |
 | 159 | **[電気風呂の怪死事件――量子位相空間における愛の共鳴](content/2026-12-18_umino_denki_furo_kaishi.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/umino-denki-furo-kaishi.html) | [📄原稿](content/2026-12-18_umino_denki_furo_kaishi.md) | [🎨挿絵](content/2026-12-18_umino_denki_furo_kaishi.png) | 海野十三[『電気風呂の怪死事件』](https://www.aozora.gr.jp/cards/000160/card1229.html) | 理研大規模光量子クラスタ状態計算を用いた、非線形動的グラフ理論に基づく「密室」内の局所的次元崩壊と、超伝導体におけるクーパー対のコヒーレンス崩壊に伴う意識情報の散逸構造への不可逆変換プロセス | 7,024字 |
