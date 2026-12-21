@@ -1,5 +1,41 @@
 [
   {
+    "no": 164,
+    "work_id": "kokoda-unmei",
+    "title": "運命――量子相関による宿命のスペクトル解析",
+    "original_title": "運命",
+    "original_author": "幸田露伴",
+    "modern_tech": "超伝導量子ビットを用いた高次元多様体上の動的トポロジカル欠陥解析と、RIKEN量子計算基盤における非可換代数構造の固有値スペクトル推定（ホロノミック・ループ・アルゴリズム×JAXA高度時空間測地学）",
+    "has_image": true,
+    "url": "stories/kokoda-unmei.html",
+    "image": "assets/images/kokoda-unmei.png",
+    "char_count": 7044
+  },
+  {
+    "no": 163,
+    "work_id": "umino-meishi-houmonki",
+    "title": "名士訪問記――権威の位相空間における量子相転移と階層の崩壊",
+    "original_title": "名士訪問記",
+    "original_author": "海野十三",
+    "modern_tech": "東京大学・RIKENにおける動的トポロジカル幾何学と、超伝導量子ビットによる非可換群構造のリアルタイム演算を用いた社会階層の位相空間写像（量子もつれ相関解析×高次元多様体上の欠陥理論）",
+    "has_image": true,
+    "url": "stories/umino-meishi-houmonki.html",
+    "image": "assets/images/umino-meishi-houmonki.png",
+    "char_count": 6879
+  },
+  {
+    "no": 162,
+    "work_id": "umino-kancho-jiken",
+    "title": "間諜座事件――時空の歪みに潜む多層位相空間の亡霊",
+    "original_title": "間諜座事件",
+    "original_author": "海野十三",
+    "modern_tech": "東京大学・理研共同研究による「超伝導量子ビットを用いた動的トポロジカル絶縁体における非線形グラフ理論の多層位相空間解析」および「高精度時間軸へのカシミール効果を統合した時空間測地学アルゴリズム」",
+    "has_image": true,
+    "url": "stories/umino-kancho-jiken.html",
+    "image": "assets/images/umino-kancho-jiken.png",
+    "char_count": 7376
+  },
+  {
     "no": 161,
     "work_id": "kyoka-nyokaku",
     "title": "女客――高次元多様体からの漏洩と、量子力学的孤独への招待",
