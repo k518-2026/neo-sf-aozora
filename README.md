@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成**: Mac mini M4 ローカルAI（Ollama `qwen2.5:14b` / `gemma4:12b` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の商用生成AI APIは一切使用せず、すべてローカル環境で執筆・画像生成を行っています。
-- **収録作品数**: 全 **164** 作品（うち挿絵付き **164** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-22 10:53 JST）
+- **収録作品数**: 全 **167** 作品（うち挿絵付き **167** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-22 21:31 JST）
 
 ---
 
@@ -14,6 +14,9 @@
 
 | No. | リブート小説タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | 原典作品（青空文庫） | 導入した現代先端科学技術 | 文字数 |
 |:---:|:---|:---:|:---:|:---:|:---|:---|---:|
+| 167 | **[奉行と人相学――量子バイオメトリクスによる運命の位相空間解析](content/2026-12-22_kikuchi_bugyo_jinso_gaku.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kikuchi-bugyo-jinso-gaku.html) | [📄原稿](content/2026-12-22_kikuchi_bugyo_jinso_gaku.md) | [🎨挿絵](content/2026-12-22_kikuchi_bugyo_jinso_gaku.png) | 菊池寛[『奉行と人相学』](https://www.aozora.gr.jp/cards/000083/card46591.html) | NICTによる超高精度時間同期と、東京大学の研究に基づく動的トポロジカル欠陥を伴う量子バイオメトリクス解析。人相から読み取られる潜在的な行動確率を非ユークリッド幾何学の位相空間上でマッピングし、個人の「運命」を予測する高度なホロノミック・ループ・アルゴリズム。 | 6,820字 |
+| 166 | **[ハムレット――時空の特異点に刻まはれた純愛の測地線](content/2026-12-22_kyusei_hamuretto.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyusei-hamuretto.html) | [📄原稿](content/2026-12-22_kyusei_hamuretto.md) | [🎨挿絵](content/2026-12-22_kyusei_hamuretto.png) | 久生十蘭[『ハムレット』](https://www.aozora.gr.jp/cards/001224/card51822.html) | 東京大学・AIST共同開発の超高精度時空間測地学と、RIKENにおける動的トポロジカル絶縁体への相転移プロセスによる意識の量子デコヒーレンス解析 | 7,553字 |
+| 165 | **[ある抗議書――量子相転移の特異点](content/2026-12-22_kikuchi_aru_kougisho.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kikuchi-aru-kougisho.html) | [📄原稿](content/2026-12-22_kikuchi_aru_kougisho.md) | [🎨挿絵](content/2026-12-22_kikuchi_aru_kougisho.png) | 菊池寛[『ある抗議書』](https://www.aozora.gr.jp/cards/000083/card1341.html) | RIKEN（理化学研究所）における超伝導量子ビットを用いた多体相互作用シミュレーションと、東京大学における高次元多様体上の動的トポロジカル欠陥解析を統合した次世代型意志決定アルゴリズムの開発 | 7,153字 |
 | 164 | **[運命――量子相関による宿命のスペクトル解析](content/2026-12-21_kokoda_unmei.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kokoda-unmei.html) | [📄原稿](content/2026-12-21_kokoda_unmei.md) | [🎨挿絵](content/2026-12-21_kokoda_unmei.png) | 幸田露伴[『運命』](https://www.aozora.gr.jp/cards/000051/card1452.html) | 超伝導量子ビットを用いた高次元多様体上の動的トポロジカル欠陥解析と、RIKEN量子計算基盤における非可換代数構造の固有値スペクトル推定（ホロノミック・ループ・アルゴリズム×JAXA高度時空間測地学） | 7,044字 |
 | 163 | **[名士訪問記――権威の位相空間における量子相転移と階層の崩壊](content/2026-12-21_umino_meishi_houmonki.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/umino-meishi-houmonki.html) | [📄原稿](content/2026-12-21_umino_meishi_houmonki.md) | [🎨挿絵](content/2026-12-21_umino_meishi_houmonki.png) | 海野十三[『名士訪問記』](https://www.aozora.gr.jp/cards/000160/card43590.html) | 東京大学・RIKENにおける動的トポロジカル幾何学と、超伝導量子ビットによる非可換群構造のリアルタイム演算を用いた社会階層の位相空間写像（量子もつれ相関解析×高次元多様体上の欠陥理論） | 6,879字 |
 | 162 | **[間諜座事件――時空の歪みに潜む多層位相空間の亡霊](content/2026-12-21_umino_kancho_jiken.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/umino-kancho-jiken.html) | [📄原稿](content/2026-12-21_umino_kancho_jiken.md) | [🎨挿絵](content/2026-12-21_umino_kancho_jiken.png) | 海野十三[『間諜座事件』](https://www.aozora.gr.jp/cards/000160/card1243.html) | 東京大学・理研共同研究による「超伝導量子ビットを用いた動的トポロジカル絶縁体における非線形グラフ理論の多層位相空間解析」および「高精度時間軸へのカシミール効果を統合した時空間測地学アルゴリズム」 | 7,376字 |
