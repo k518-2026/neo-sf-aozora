@@ -1738,5 +1738,19 @@
       "BROPHY, J. (1987). Computer controlled operation of a two-engine xenon ion propulsion system. *19th  International Electric Propulsion Conference*.",
       "Research Collaboration (2020). Synthesis of Amino Acids from Aldehydes and Ammonia: Implications for Organic Reactions in Carbonaceous Chondrite Parent Bodies. *American Chemical Society (ACS)*."
     ]
+  },
+  {
+    "work_id": "terada-tensai-to-kokubo",
+    "original_title": "天災と国防",
+    "original_author": "寺田寅彦",
+    "reboot_title": "天災と国防――熱力学の檻に囚われた祈り",
+    "posted_at": "2026-12-23T08:58:05.777988+09:00",
+    "file_path": "content/2026-11-13_terada_tensai_to_kokubo.md",
+    "status": "publish",
+    "references": [
+      "Hosogane, N., JT-60SA Design Team and Japan-Europe Satellite Tokamak Working Group (2007). Superconducting Tokamak JT-60SA Project for ITER and DEMO Researches. *Fusion Science and Technology*, 52(3), 375-382.",
+      "MUTO, S., LHD Experimental Group (2013). Design for X-Ray Imaging Spectroscopy in Large Helical Device. *Plasma and Fusion Research*, 8(0), 2402140-2402140.",
+      "NBI Team (2015). Progress and future developments of high current ion source for neutral beam injector in the ASIPP. *AIP Conference Proceedings*, 1655, 040015."
+    ]
   }
 ]
