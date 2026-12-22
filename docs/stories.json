@@ -1,5 +1,41 @@
 [
   {
+    "no": 167,
+    "work_id": "kikuchi-bugyo-jinso-gaku",
+    "title": "奉行と人相学――量子バイオメトリクスによる運命の位相空間解析",
+    "original_title": "奉行と人相学",
+    "original_author": "菊池寛",
+    "modern_tech": "NICTによる超高精度時間同期と、東京大学の研究に基づく動的トポロジカル欠陥を伴う量子バイオメトリクス解析。人相から読み取られる潜在的な行動確率を非ユークリッド幾何学の位相空間上でマッピングし、個人の「運命」を予測する高度なホロノミック・ループ・アルゴリズム。",
+    "has_image": true,
+    "url": "stories/kikuchi-bugyo-jinso-gaku.html",
+    "image": "assets/images/kikuchi-bugyo-jinso-gaku.png",
+    "char_count": 6820
+  },
+  {
+    "no": 166,
+    "work_id": "kyusei-hamuretto",
+    "title": "ハムレット――時空の特異点に刻まはれた純愛の測地線",
+    "original_title": "ハムレット",
+    "original_author": "久生十蘭",
+    "modern_tech": "東京大学・AIST共同開発の超高精度時空間測地学と、RIKENにおける動的トポロジカル絶縁体への相転移プロセスによる意識の量子デコヒーレンス解析",
+    "has_image": true,
+    "url": "stories/kyusei-hamuretto.html",
+    "image": "assets/images/kyusei-hamuretto.png",
+    "char_count": 7553
+  },
+  {
+    "no": 165,
+    "work_id": "kikuchi-aru-kougisho",
+    "title": "ある抗議書――量子相転移の特異点",
+    "original_title": "ある抗議書",
+    "original_author": "菊池寛",
+    "modern_tech": "RIKEN（理化学研究所）における超伝導量子ビットを用いた多体相互作用シミュレーションと、東京大学における高次元多様体上の動的トポロジカル欠陥解析を統合した次世代型意志決定アルゴリズムの開発",
+    "has_image": true,
+    "url": "stories/kikuchi-aru-kougisho.html",
+    "image": "assets/images/kikuchi-aru-kougisho.png",
+    "char_count": 7153
+  },
+  {
     "no": 164,
     "work_id": "kokoda-unmei",
     "title": "運命――量子相関による宿命のスペクトル解析",
