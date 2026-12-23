@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成**: Mac mini M4 ローカルAI（Ollama `qwen2.5:14b` / `gemma4:12b` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の商用生成AI APIは一切使用せず、すべてローカル環境で執筆・画像生成を行っています。
-- **収録作品数**: 全 **167** 作品（うち挿絵付き **167** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-23 08:58 JST）
+- **収録作品数**: 全 **169** 作品（うち挿絵付き **169** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-23 18:50 JST）
 
 ---
 
@@ -14,6 +14,8 @@
 
 | No. | リブート小説タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | 原典作品（青空文庫） | 導入した現代先端科学技術 | 文字数 |
 |:---:|:---|:---:|:---:|:---:|:---|:---|---:|
+| 169 | **[決戦川中島　上杉謙信の巻――量子相転移による「義」の幾何学的再構築](content/2026-12-23_sakaguchi_kessen_kawanakajima.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/sakaguchi-kessen-kawanakajima.html) | [📄原稿](content/2026-12-23_sakaguchi_kessen_kawanakajima.md) | [🎨挿絵](content/2026-12-23_sakaguchi_kessen_kawanakajima.png) | 坂口安吾[『決戦川中島　上杉謙信の巻』](https://www.aozora.gr.jp/cards/001095/card42952.html) | RIKENにおける量子多体相互作用に基づく超伝導量子ビット上の不確定性原理解析と、JAXA高度時空間測地学による高次元多様体情報の同期技術 | 7,156字 |
+| 168 | **[縊死体――量子デコヒーレンスによる意識の相転移](content/2026-12-23_yumenokyuusaku_ikuishitai.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/yumenokyuusaku-ikuishitai.html) | [📄原稿](content/2026-12-23_yumenokyuusaku_ikuishitai.md) | [🎨挿絵](content/2026-12-23_yumenokyuusaku_ikuishitai.png) | 夢野久作[『縊死体』](https://www.aozora.gr.jp/cards/000096/card2377.html) | 東京大学・量子バイオメトリクスにおける神経活動の動的トポロジカル構造解析と、RIKEN（理研）の超伝導量子ビットを用いた多体相互作用による意識状態のハミルトニアン演算および局所的な次元崩壊シミュレーション | 7,305字 |
 | 167 | **[奉行と人相学――量子バイオメトリクスによる運命の位相空間解析](content/2026-12-22_kikuchi_bugyo_jinso_gaku.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kikuchi-bugyo-jinso-gaku.html) | [📄原稿](content/2026-12-22_kikuchi_bugyo_jinso_gaku.md) | [🎨挿絵](content/2026-12-22_kikuchi_bugyo_jinso_gaku.png) | 菊池寛[『奉行と人相学』](https://www.aozora.gr.jp/cards/000083/card46591.html) | NICTによる超高精度時間同期と、東京大学の研究に基づく動的トポロジカル欠陥を伴う量子バイオメトリクス解析。人相から読み取られる潜在的な行動確率を非ユークリッド幾何学の位相空間上でマッピングし、個人の「運命」を予測する高度なホロノミック・ループ・アルゴリズム。 | 6,820字 |
 | 166 | **[ハムレット――時空の特異点に刻まはれた純愛の測地線](content/2026-12-22_kyusei_hamuretto.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kyusei-hamuretto.html) | [📄原稿](content/2026-12-22_kyusei_hamuretto.md) | [🎨挿絵](content/2026-12-22_kyusei_hamuretto.png) | 久生十蘭[『ハムレット』](https://www.aozora.gr.jp/cards/001224/card51822.html) | 東京大学・AIST共同開発の超高精度時空間測地学と、RIKENにおける動的トポロジカル絶縁体への相転移プロセスによる意識の量子デコヒーレンス解析 | 7,553字 |
 | 165 | **[ある抗議書――量子相転移の特異点](content/2026-12-22_kikuchi_aru_kougisho.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kikuchi-aru-kougisho.html) | [📄原稿](content/2026-12-22_kikuchi_aru_kougisho.md) | [🎨挿絵](content/2026-12-22_kikuchi_aru_kougisho.png) | 菊池寛[『ある抗議書』](https://www.aozora.gr.jp/cards/000083/card1341.html) | RIKEN（理化学研究所）における超伝導量子ビットを用いた多体相互作用シミュレーションと、東京大学における高次元多様体上の動的トポロジカル欠陥解析を統合した次世代型意志決定アルゴリズムの開発 | 7,153字 |
