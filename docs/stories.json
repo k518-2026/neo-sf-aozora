@@ -1,5 +1,29 @@
 [
   {
+    "no": 169,
+    "work_id": "sakaguchi-kessen-kawanakajima",
+    "title": "決戦川中島　上杉謙信の巻――量子相転移による「義」の幾何学的再構築",
+    "original_title": "決戦川中島　上杉謙信の巻",
+    "original_author": "坂口安吾",
+    "modern_tech": "RIKENにおける量子多体相互作用に基づく超伝導量子ビット上の不確定性原理解析と、JAXA高度時空間測地学による高次元多様体情報の同期技術",
+    "has_image": true,
+    "url": "stories/sakaguchi-kessen-kawanakajima.html",
+    "image": "assets/images/sakaguchi-kessen-kawanakajima.png",
+    "char_count": 7156
+  },
+  {
+    "no": 168,
+    "work_id": "yumenokyuusaku-ikuishitai",
+    "title": "縊死体――量子デコヒーレンスによる意識の相転移",
+    "original_title": "縊死体",
+    "original_author": "夢野久作",
+    "modern_tech": "東京大学・量子バイオメトリクスにおける神経活動の動的トポロジカル構造解析と、RIKEN（理研）の超伝導量子ビットを用いた多体相互作用による意識状態のハミルトニアン演算および局所的な次元崩壊シミュレーション",
+    "has_image": true,
+    "url": "stories/yumenokyuusaku-ikuishitai.html",
+    "image": "assets/images/yumenokyuusaku-ikuishitai.png",
+    "char_count": 7305
+  },
+  {
     "no": 167,
     "work_id": "kikuchi-bugyo-jinso-gaku",
     "title": "奉行と人相学――量子バイオメトリクスによる運命の位相空間解析",
