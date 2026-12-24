@@ -1766,5 +1766,19 @@
       "Wang, X., Wang, Z., Li, H., Chen, L., Wu, F. (2022). High-Capacity Sulfide All-Solid-State Lithium Battery with Conversion-Type Iron Fluoride Cathode. *Elsevier BV*.",
       "Research Collaboration (2005). Mechanics of a One‐Dimensional Crystal. *The Crystal Lattice*, 15-57."
     ]
+  },
+  {
+    "work_id": "mori-kanzan-jittoku",
+    "original_title": "寒山拾得",
+    "original_author": "森鴎外",
+    "reboot_title": "寒山拾得――量子もつれの果てに響く双生の共鳴",
+    "posted_at": "2026-12-25T08:47:40.395978+09:00",
+    "file_path": "content/2026-11-13_mori_kanzan_jittoku.md",
+    "status": "publish",
+    "references": [
+      "Sato, M. (2020). The Supercomputer “Fugaku” and Arm-SVE enabled A64FX processor for energy-efficiency and sustained application performance. *2020 19th International Symposium on Parallel and Distributed Computing (ISPDC)*, 1-5.",
+      "Johnson, H. (2023). Exploration of Optimizing FPGA-based Qubit Controller for Experiments on Superconducting Quantum Computing Hardware. *Exploration of Optimizing FPGA-based Qubit Controller for Experiments on Superconducting Quantum Computing Hardware*.",
+      "Thipperudra, A., Singh, R., Aralekallu, S. (2025). The Variational Quantum Eigensolver (VQE): A Quantum-Classical Hybrid Approach for Computational Physics and Quantum Simulation.. *Elsevier BV*."
+    ]
   }
 ]
