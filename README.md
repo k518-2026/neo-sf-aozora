@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成**: Mac mini M4 ローカルAI（Ollama `qwen2.5:14b` / `gemma4:12b` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の商用生成AI APIは一切使用せず、すべてローカル環境で執筆・画像生成を行っています。
-- **収録作品数**: 全 **169** 作品（うち挿絵付き **169** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-25 08:47 JST）
+- **収録作品数**: 全 **172** 作品（うち挿絵付き **172** 作品 / 原典文豪 **31** 名 / 最終更新: 2026-12-25 23:29 JST）
 
 ---
 
@@ -14,6 +14,9 @@
 
 | No. | リブート小説タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | 原典作品（青空文庫） | 導入した現代先端科学技術 | 文字数 |
 |:---:|:---|:---:|:---:|:---:|:---|:---|---:|
+| 172 | **[誰も知らぬ――量子力学的孤独の幾何学](content/2026-12-25_dazai_daremo_shiranu.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/dazai-daremo-shiranu.html) | [📄原稿](content/2026-12-25_dazai_daremo_shiranu.md) | [🎨挿絵](content/2026-12-25_dazai_daremo_shiranu.png) | 太宰治[『誰も知らぬ』](https://www.aozora.gr.jp/cards/000035/card252.html) | JAXA高度時空間測地学における高次元多様体情報の同期と、RIKEN量子計算機上の動的トポロジカル欠陥解析による意識の非可換代数構造の抽出 | 7,003字 |
+| 171 | **[彼は昔の彼ならず――量子デコヒーレンスによる人格の相転移と双対空間への投影](content/2026-12-25_dazai_kare_mukashi_nozura.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/dazai-kare-mukashi-nozura.html) | [📄原稿](content/2026-12-25_dazai_kare_mukashi_nozura.md) | [🎨挿絵](content/2026-12-25_dazai_kare_mukashi_nozura.png) | 太宰治[『彼は昔の彼ならず』](https://www.aozora.gr.jp/cards/000035/card300.html) | RIKEN量子計算機を用いた自己相似的再帰構造の解析と、JAXA高度時空間測地学に基づく『過去の自分』の因果律崩壊プロセスにおける動的トポロジカル欠陥の特定 | 7,428字 |
+| 170 | **[猫と庄造と二人のおんな――量子相転移による情念の幾何学](content/2026-12-25_tanizaki_neko_shojo.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/tanizaki-neko-shojo.html) | [📄原稿](content/2026-12-25_tanizaki_neko_shojo.md) | [🎨挿絵](content/2026-12-25_tanizaki_neko_shojo.png) | 谷崎潤一郎[『猫と庄造と二人のおんな』](https://www.aozora.gr.jp/cards/001383/card59827.html) | 超伝導量子ビットを用いた高次元多様体上での非可換リー群の位相空間解析、およびNICTにおける超高精度時空同期による意識状態のホロノミック・ループ・アルゴリズム実装 | 6,759字 |
 | 169 | **[決戦川中島　上杉謙信の巻――量子相転移による「義」の幾何学的再構築](content/2026-12-23_sakaguchi_kessen_kawanakajima.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/sakaguchi-kessen-kawanakajima.html) | [📄原稿](content/2026-12-23_sakaguchi_kessen_kawanakajima.md) | [🎨挿絵](content/2026-12-23_sakaguchi_kessen_kawanakajima.png) | 坂口安吾[『決戦川中島　上杉謙信の巻』](https://www.aozora.gr.jp/cards/001095/card42952.html) | RIKENにおける量子多体相互作用に基づく超伝導量子ビット上の不確定性原理解析と、JAXA高度時空間測地学による高次元多様体情報の同期技術 | 7,156字 |
 | 168 | **[縊死体――量子デコヒーレンスによる意識の相転移](content/2026-12-23_yumenokyuusaku_ikuishitai.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/yumenokyuusaku-ikuishitai.html) | [📄原稿](content/2026-12-23_yumenokyuusaku_ikuishitai.md) | [🎨挿絵](content/2026-12-23_yumenokyuusaku_ikuishitai.png) | 夢野久作[『縊死体』](https://www.aozora.gr.jp/cards/000096/card2377.html) | 東京大学・量子バイオメトリクスにおける神経活動の動的トポロジカル構造解析と、RIKEN（理研）の超伝導量子ビットを用いた多体相互作用による意識状態のハミルトニアン演算および局所的な次元崩壊シミュレーション | 7,305字 |
 | 167 | **[奉行と人相学――量子バイオメトリクスによる運命の位相空間解析](content/2026-12-22_kikuchi_bugyo_jinso_gaku.md)** | [🌐Web版](https://k518-2026.github.io/neo-sf-aozora/stories/kikuchi-bugyo-jinso-gaku.html) | [📄原稿](content/2026-12-22_kikuchi_bugyo_jinso_gaku.md) | [🎨挿絵](content/2026-12-22_kikuchi_bugyo_jinso_gaku.png) | 菊池寛[『奉行と人相学』](https://www.aozora.gr.jp/cards/000083/card46591.html) | NICTによる超高精度時間同期と、東京大学の研究に基づく動的トポロジカル欠陥を伴う量子バイオメトリクス解析。人相から読み取られる潜在的な行動確率を非ユークリッド幾何学の位相空間上でマッピングし、個人の「運命」を予測する高度なホロノミック・ループ・アルゴリズム。 | 6,820字 |
