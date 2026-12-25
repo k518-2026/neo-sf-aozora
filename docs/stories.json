@@ -1,5 +1,41 @@
 [
   {
+    "no": 172,
+    "work_id": "dazai-daremo-shiranu",
+    "title": "誰も知らぬ――量子力学的孤独の幾何学",
+    "original_title": "誰も知らぬ",
+    "original_author": "太宰治",
+    "modern_tech": "JAXA高度時空間測地学における高次元多様体情報の同期と、RIKEN量子計算機上の動的トポロジカル欠陥解析による意識の非可換代数構造の抽出",
+    "has_image": true,
+    "url": "stories/dazai-daremo-shiranu.html",
+    "image": "assets/images/dazai-daremo-shiranu.png",
+    "char_count": 7003
+  },
+  {
+    "no": 171,
+    "work_id": "dazai-kare-mukashi-nozura",
+    "title": "彼は昔の彼ならず――量子デコヒーレンスによる人格の相転移と双対空間への投影",
+    "original_title": "彼は昔の彼ならず",
+    "original_author": "太宰治",
+    "modern_tech": "RIKEN量子計算機を用いた自己相似的再帰構造の解析と、JAXA高度時空間測地学に基づく『過去の自分』の因果律崩壊プロセスにおける動的トポロジカル欠陥の特定",
+    "has_image": true,
+    "url": "stories/dazai-kare-mukashi-nozura.html",
+    "image": "assets/images/dazai-kare-mukashi-nozura.png",
+    "char_count": 7428
+  },
+  {
+    "no": 170,
+    "work_id": "tanizaki-neko-shojo",
+    "title": "猫と庄造と二人のおんな――量子相転移による情念の幾何学",
+    "original_title": "猫と庄造と二人のおんな",
+    "original_author": "谷崎潤一郎",
+    "modern_tech": "超伝導量子ビットを用いた高次元多様体上での非可換リー群の位相空間解析、およびNICTにおける超高精度時空同期による意識状態のホロノミック・ループ・アルゴリズム実装",
+    "has_image": true,
+    "url": "stories/tanizaki-neko-shojo.html",
+    "image": "assets/images/tanizaki-neko-shojo.png",
+    "char_count": 6759
+  },
+  {
     "no": 169,
     "work_id": "sakaguchi-kessen-kawanakajima",
     "title": "決戦川中島　上杉謙信の巻――量子相転移による「義」の幾何学的再構築",
