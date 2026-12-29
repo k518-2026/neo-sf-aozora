@@ -1822,5 +1822,19 @@
       "Wang, Y., Yu, H. (2012). Design exploration of ultra-low power non-volatile memory based on topological insulator. *Proceedings of the 2012 IEEE/ACM International Symposium on Nanoscale Architectures*, 30-35.",
       "Arun Patil, M. S. (2024). Rhizome Rot Disease Recognition in Turmeric Plant Using CNN-SVM Hybrid Algorithm. *African Journal of Biomedical Research*, 295-305."
     ]
+  },
+  {
+    "work_id": "yokomitsu-kikai",
+    "original_title": "機械",
+    "original_author": "横光利一",
+    "reboot_title": "機械――極限ナノ秒に封じられた魂の残滓",
+    "posted_at": "2026-12-29T11:37:22.131872+09:00",
+    "file_path": "content/2026-11-16_yokomitsu_kikai.md",
+    "status": "publish",
+    "references": [
+      "Misawa, K. (2017). Femtosecond Time-resolved X-ray Absorption Spectroscopy of Liquids Using the SPring-8 Angstrom Compact Free-Electron Laser (SACLA. *Frontiers in Optics 2017*, LTu5F.3.",
+      "Research Collaboration (2020). Real-Time Tracking of Photoinduced MetalMetal Bond Formation in a d8d8 Di-Iridium Complex by Vibrational Coherence and Femtosecond Stimulated Raman Spectroscopy. *American Chemical Society (ACS)*.",
+      "Ueyama, T., Inoue, T., Komatsu, R., Kohmura, Y., Yabashi, M., Matsuyama, S. (2025). Development of ultrathin deformable mirror for a novel sub-10nm focusing optical system. *Advances in X-Ray/EUV Sources, Optics, and Components XX*, 16."
+    ]
   }
 ]
