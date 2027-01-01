@@ -1864,5 +1864,19 @@
       "Research Collaboration (2025). Metal-Organic Frameworks or Porous Coordination Polymers. *CRC Press*.",
       "Research Collaboration (2020). Desorption Kinetics Profiling of Volatile Organic Compounds in Nanoporous Anodic Alumina Photonic Crystal Optical Microcavities. *American Chemical Society (ACS)*."
     ]
+  },
+  {
+    "work_id": "miyazawa-signal-to-signalless",
+    "original_title": "シグナルとシグナレス",
+    "original_author": "宮沢賢治",
+    "reboot_title": "シグナルとシグナレス――極低温に刻印される磁束の恋",
+    "posted_at": "2027-01-01T09:56:52.475126+09:00",
+    "file_path": "content/2026-11-18_miyazawa_signal_to_signalless.md",
+    "status": "publish",
+    "references": [
+      "Wang, J., Wang, S. (2017). 4. Superconducting magnetic levitation. *High Temperature Superconducting Magnetic Levitation*, 87-118.",
+      "Jones, H. (2012). High temperature superconductor (HTS) magnets. *High Temperature Superconductors (HTS) for Energy Applications*, 140-180.",
+      "Sanders, S. C. (2020). Magnetic flux motion and flux pinning in superconductors. *Iowa State University*."
+    ]
   }
 ]
